@@ -22,6 +22,7 @@ export const SITE_BRAND = {
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
   { label: "Solutions", href: "/solutions" },
   {
     label: "Services",
@@ -37,14 +38,13 @@ export const NAV_ITEMS: NavItem[] = [
     ],
   },
   { label: "Products", href: "/products" },
-  { label: "About Us", href: "/about" },
+
   {
     label: "Resources",
     href: "/resources",
     children: [
       { label: "Knowledge Hub", href: "/resources", description: "Guides, calculators & technical manuals" },
       { label: "Farmer Case Studies", href: "/resources/case-studies", description: "Verified yield & ROI outcomes" },
-      { label: "News & Insights", href: "/insights", description: "Latest research & agronomy articles" },
       { label: "FAQ", href: "/resources/faq", description: "Common questions answered" },
       { label: "Careers", href: "/careers", description: "Join our agronomy & robotics team" },
     ],
