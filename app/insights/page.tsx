@@ -1,0 +1,49 @@
+import React from "react";
+import Link from "next/link";
+import { PageHero } from "@/components/PageHero";
+import { INSIGHTS_DATA } from "@/lib/site-data";
+import { ArrowRightIcon } from "@/components/Icons";
+
+export const metadata = {
+  title: "News & Insights | TerraPulse AgriTech",
+  description: "Agronomy research, precision agriculture field notes, and industry updates.",
+};
+
+export default function InsightsPage() {
+  return (
+    <div>
+      <PageHero
+        title="NEWS & INSIGHTS"
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Insights" }]}
+      />
+
+      <section className="py-16 lg:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+          {INSIGHTS_DATA.map((post) => (
+            <Link key={post.slug} href={post.href} className="group flex flex-col">
+              <div className="overflow-hidden rounded-2xl aspect-[16/10] bg-slate-100 border border-slate-200">
+                <img
+                  src={post.image}
+                  alt={post.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div className="mt-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#E08E26]">
+                <span>{post.date}</span>
+                <span className="text-slate-300">•</span>
+                <span className="text-slate-500">{post.category}</span>
+              </div>
+              <h2 className="mt-2 font-display font-bold text-xl uppercase text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
+                {post.title}
+              </h2>
+              <p className="mt-2 text-sm text-slate-600 leading-relaxed">{post.excerpt}</p>
+              <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0B3B2E]">
+                Read More <ArrowRightIcon className="w-3.5 h-3.5" />
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
