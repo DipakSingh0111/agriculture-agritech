@@ -18,17 +18,27 @@ export function PageHero({ title, breadcrumbs, image }: PageHeroProps) {
   const bannerImage =
     image ??
     sectionsData.PageHero?.variants?.AgriVantaPageHero1?.bannerImage ??
-    "/images/hero-sprout.jpg";
+    "/images/page-banner.jpg";
   return (
     <section className="relative overflow-hidden bg-[#0B3B2E] text-white min-h-[190px] sm:min-h-[260px] lg:min-h-[300px] py-10 sm:py-12 flex items-center">
+      {/* Full HD background image */}
       <motion.div
-        initial={{ scale: 1.06, opacity: 0.2 }}
-        animate={{ scale: 1, opacity: 0.35 }}
+        initial={{ scale: 1.05, opacity: 0.7 }}
+        animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url('${bannerImage}')` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b sm:bg-gradient-to-r from-[#061D17]/95 via-[#0B3B2E]/85 to-[#114B3B]/75" />
+      {/* Left-side blur & dark emerald gradient behind text; right side stays crisp HD */}
+      <div
+        className="absolute inset-y-0 left-0 w-full sm:w-[70%] lg:w-[60%] backdrop-blur-md bg-gradient-to-r from-[#061D17]/92 via-[#0B3B2E]/75 to-transparent"
+        style={{
+          WebkitMaskImage:
+            "linear-gradient(to right, black 55%, transparent 100%)",
+          maskImage: "linear-gradient(to right, black 55%, transparent 100%)",
+        }}
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#061D17]/80 via-[#0B3B2E]/35 to-transparent sm:from-[#061D17]/65 sm:via-transparent sm:to-transparent" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center text-center sm:items-start sm:text-left">
         <motion.nav

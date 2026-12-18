@@ -162,7 +162,7 @@
               "footerLogo": "/images/footer_logo.png",
               "ctaLabel": "Contact",
               "ctaHref": "/contact",
-              "pageHeroBannerImage": "/images/hero-sprout.jpg"
+              "pageHeroBannerImage": "/images/page-banner.jpg"
             }
           }
         },
@@ -215,6 +215,10 @@
                       "href": "/resources/mission-vision"
                     },
                     {
+                      "label": "Testimonials",
+                      "href": "/resources/testimonials"
+                    },
+                    {
                       "label": "FAQ",
                       "href": "/resources/faq"
                     },
@@ -239,7 +243,7 @@
         "PageHero": {
           "variants": {
             "AgriVantaPageHero1": {
-              "bannerImage": "/images/hero-sprout.jpg"
+              "bannerImage": "/images/page-banner.jpg"
             }
           }
         },
@@ -1021,6 +1025,13 @@
                   "role": "Prairie Ridge Estates • 3,200 Acres",
                   "crop": "Canola & Barley",
                   "image": "/images/tractor-field.jpg"
+                },
+                {
+                  "quote": "Combining AgriVanta's satellite NDVI alerts with solar-powered soil probes helped us cut pump runtime by 38% and lift cotton boll retention across 950 acres.",
+                  "name": "Arjun Deshmukh",
+                  "role": "Deccan Precision Growers • 950 Acres",
+                  "crop": "Cotton & Pulses",
+                  "image": "/images/smart-irrigation.jpg"
                 }
               ]
             }

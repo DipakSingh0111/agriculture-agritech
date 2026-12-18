@@ -19,19 +19,23 @@ export default function AboutPage() {
   if (!aboutPage) return null;
   const {
     bannerTitle,
+    pageTitle,
     breadcrumbLabel,
     story,
     visionMissionHeader,
     vision,
     mission,
     whyChooseUs,
-  } = aboutPage;
+  } = aboutPage as typeof aboutPage & { pageTitle?: string };
 
   return (
     <div>
       <PageHero
-        title={bannerTitle}
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: breadcrumbLabel }]}
+        title={bannerTitle ?? pageTitle ?? "ABOUT US"}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: breadcrumbLabel ?? "About Us" },
+        ]}
       />
 
       {/* 1. WHO WE ARE */}
