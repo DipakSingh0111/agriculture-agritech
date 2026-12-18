@@ -154,9 +154,9 @@
             "AgriVantaGlobal1": {
               "name": "AgriVanta",
               "tagline": "Growing a Smarter Future",
-              "email": "hello@agrivanta.ag",
-              "phone": "+1 (800) 555-0194",
-              "address": "420 Precision Way, Des Moines, IA 50309",
+              "email": "info@xyz",
+              "phone": "+91 00000 00000",
+              "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
               "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",
               "navbarLogo": "/images/navbar_logo.png",
               "footerLogo": "/images/footer_logo.png",
@@ -172,9 +172,9 @@
               "brand": {
                 "name": "AgriVanta",
                 "tagline": "Growing a Smarter Future",
-                "email": "hello@agrivanta.ag",
-                "phone": "+1 (800) 555-0194",
-                "address": "420 Precision Way, Des Moines, IA 50309",
+                "email": "info@xyz",
+                "phone": "+91 00000 00000",
+                "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
                 "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",
                 "navbarLogo": "/images/navbar_logo.png",
                 "footerLogo": "/images/footer_logo.png",
@@ -1834,6 +1834,11 @@
               "pageTitle": "CONTACT US",
               "heading": "Regional Support Desk",
               "description": "Whether you manage 50 acres or a 10,000-acre cooperative, our team responds within 24 hours.",
+              "image": "/images/farmer-tablet.jpg",
+              "imageAlt": "AgriVanta agronomist consulting with grower in the field",
+              "imageEyebrow": "Direct Agronomy Desk",
+              "imageTitle": "24-Hour Field Response",
+              "imageSubtitle": "Connect directly with certified agronomists and precision hardware engineers.",
               "successTitle": "Consultation Request Received!",
               "successDescription": "A certified AgriVanta agronomist will contact you within one business day.",
               "interests": [
@@ -1842,6 +1847,18 @@
                 "Quality Seeds & Bio-Inputs",
                 "Automated Drip Irrigation"
               ],
+              "form": {
+                "fullNameLabel": "Full Name",
+                "fullNamePlaceholder": "Rajesh Patel",
+                "emailLabel": "Email Address",
+                "emailPlaceholder": "info@xyz",
+                "farmSizeLabel": "Farm Size (Acres)",
+                "farmSizePlaceholder": "e.g. 250 Acres",
+                "interestLabel": "Area of Interest",
+                "messageLabel": "Message",
+                "messagePlaceholder": "Tell us about your crops, soil challenges, or goals...",
+                "submitLabel": "Submit"
+              },
               "getInTouch": {
                 "pageTitle": "GET IN TOUCH",
                 "eyebrow": "Book a Demo or Farm Audit",
@@ -2343,17 +2360,17 @@
                 {
                   "platform": "linkedin",
                   "label": "LinkedIn",
-                  "href": "#linkedin"
+                  "href": "https://www.linkedin.com"
                 },
                 {
                   "platform": "instagram",
                   "label": "Instagram",
-                  "href": "#instagram"
+                  "href": "https://www.instagram.com"
                 },
                 {
                   "platform": "youtube",
                   "label": "YouTube",
-                  "href": "#youtube"
+                  "href": "https://www.youtube.com"
                 }
               ],
               "legalLinks": [
@@ -2373,9 +2390,9 @@
               "brand": {
                 "name": "AgriVanta",
                 "tagline": "Growing a Smarter Future",
-                "email": "hello@agrivanta.ag",
-                "phone": "+1 (800) 555-0194",
-                "address": "420 Precision Way, Des Moines, IA 50309",
+                "email": "info@xyz",
+                "phone": "+91 00000 00000",
+                "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
                 "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",
                 "navbarLogo": "/images/navbar_logo.png",
                 "footerLogo": "/images/footer_logo.png",

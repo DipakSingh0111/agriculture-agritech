@@ -192,6 +192,8 @@ export function Footer({ data, globalData }: FooterSectionProps) {
                   <a
                     key={social.platform}
                     href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label={social.label}
                     className="w-9 h-9 rounded-full bg-white/10 border border-white/15 hover:bg-[#E08E26] hover:border-[#E08E26] flex items-center justify-center text-white transition-colors"
                   >
@@ -203,7 +205,24 @@ export function Footer({ data, globalData }: FooterSectionProps) {
           </div>
 
           <div className="mt-10 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/75">
-            <p>{brand.copyright}</p>
+            <p>
+              {brand.copyright.includes("Lestow") ? (
+                <>
+                  {brand.copyright.split("Lestow")[0]}
+                  <a
+                    href="https://Lestow.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#F5B041] hover:underline font-medium"
+                  >
+                    Lestow
+                  </a>
+                  {brand.copyright.split("Lestow")[1]}
+                </>
+              ) : (
+                brand.copyright
+              )}
+            </p>
             <div className="flex flex-wrap items-center gap-6">
               {legalLinks.map((item) => (
                 <Link

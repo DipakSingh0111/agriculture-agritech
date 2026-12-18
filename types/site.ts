@@ -411,13 +411,32 @@ export interface GetInTouchData {
   successDescription: string;
 }
 
+export interface ContactFormData {
+  fullNameLabel: string;
+  fullNamePlaceholder: string;
+  emailLabel: string;
+  emailPlaceholder: string;
+  farmSizeLabel: string;
+  farmSizePlaceholder: string;
+  interestLabel: string;
+  messageLabel: string;
+  messagePlaceholder: string;
+  submitLabel: string;
+}
+
 export interface ContactData {
   pageTitle: string;
   heading: string;
   description: string;
+  image: string;
+  imageAlt: string;
+  imageEyebrow: string;
+  imageTitle: string;
+  imageSubtitle: string;
   successTitle: string;
   successDescription: string;
   interests: string[];
+  form: ContactFormData;
   getInTouch: GetInTouchData;
 }
 
