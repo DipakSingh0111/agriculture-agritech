@@ -2386,16 +2386,12 @@
               ],
               "legalLinks": [
                 {
-                  "label": "Sustainability Charter",
-                  "href": "/resources/sustainability"
+                  "label": "Privacy Policy",
+                  "href": "/privacy-policy"
                 },
                 {
-                  "label": "FAQ",
-                  "href": "/resources/faq"
-                },
-                {
-                  "label": "Support Desk",
-                  "href": "/contact"
+                  "label": "Terms & Policy",
+                  "href": "/terms-and-conditions"
                 }
               ],
               "brand": {

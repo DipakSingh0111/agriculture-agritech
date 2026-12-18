@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/layout/PageHero";
 import { sectionsData } from "@/types/site";
@@ -64,7 +64,19 @@ export async function generateMetadata({
   };
 }
 
-export default async function ServiceDetailPage({
+export default function ServiceDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-white" />}>
+      <ServiceDetailContent params={params} />
+    </Suspense>
+  );
+}
+
+async function ServiceDetailContent({
   params,
 }: {
   params: Promise<{ slug: string }>;

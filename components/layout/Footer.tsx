@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import type { FooterSectionProps } from "@/types/site";
+import { sectionsData, type FooterSectionProps } from "@/types/site";
 import {
   ArrowRightIcon,
   MailIcon,
@@ -84,6 +84,58 @@ export function Footer({ data, globalData }: FooterSectionProps) {
               <p className="text-sm text-white/80 leading-relaxed max-w-sm">
                 {description}
               </p>
+            </div>
+
+            <div className="lg:col-span-2 space-y-4">
+              <h3 className="font-display font-bold text-xs uppercase tracking-[0.18em] text-[#F5B041]">
+                {quickLinksTitle}
+              </h3>
+              <ul className="space-y-2.5 text-sm text-white/85">
+                {quickLinks.map((link) => (
+                  <li key={link.label}>
+                    <Link
+                      href={link.href}
+                      className="inline-flex items-center gap-1.5 hover:text-white hover:translate-x-1 transition-all duration-200"
+                    >
+                      <span className="w-1 h-1 rounded-full bg-[#E08E26]" />
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="lg:col-span-3 space-y-4">
+              <h3 className="font-display font-bold text-xs uppercase tracking-[0.18em] text-[#F5B041]">
+                {servicesTitle}
+              </h3>
+              <ul className="space-y-2.5 text-sm text-white/85">
+                {serviceLinks.map((service, idx) => {
+                  const detailHref =
+                    sectionsData.Services?.variants?.AgriVantaServices1?.services[idx]
+                      ?.href ?? "/services";
+                  return (
+                    <li key={service}>
+                      <Link
+                        href={detailHref}
+                        className="inline-flex items-center gap-1.5 hover:text-white hover:translate-x-1 transition-all duration-200"
+                      >
+                        <span className="w-1 h-1 rounded-full bg-[#E08E26]" />
+                        {service}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+
+            <div className="lg:col-span-3 space-y-4">
+              <h3 className="font-display font-bold text-xs uppercase tracking-[0.18em] text-[#F5B041]">
+                {newsletterTitle}
+              </h3>
+              <p className="text-sm text-white/80 leading-relaxed">
+                {newsletterDescription}
+              </p>
 
               <div className="space-y-3 text-sm text-white/90 pt-1">
                 <a
@@ -111,80 +163,6 @@ export function Footer({ data, globalData }: FooterSectionProps) {
                   <span className="text-white/85">{brand.address}</span>
                 </div>
               </div>
-            </div>
-
-            <div className="lg:col-span-2 space-y-4">
-              <h3 className="font-display font-bold text-xs uppercase tracking-[0.18em] text-[#F5B041]">
-                {quickLinksTitle}
-              </h3>
-              <ul className="space-y-2.5 text-sm text-white/85">
-                {quickLinks.map((link) => (
-                  <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className="inline-flex items-center gap-1.5 hover:text-white hover:translate-x-1 transition-all duration-200"
-                    >
-                      <span className="w-1 h-1 rounded-full bg-[#E08E26]" />
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="lg:col-span-3 space-y-4">
-              <h3 className="font-display font-bold text-xs uppercase tracking-[0.18em] text-[#F5B041]">
-                {servicesTitle}
-              </h3>
-              <ul className="space-y-2.5 text-sm text-white/85">
-                {serviceLinks.map((service) => (
-                  <li key={service}>
-                    <Link
-                      href="/services"
-                      className="inline-flex items-center gap-1.5 hover:text-white hover:translate-x-1 transition-all duration-200"
-                    >
-                      <span className="w-1 h-1 rounded-full bg-[#E08E26]" />
-                      {service}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="lg:col-span-3 space-y-4">
-              <h3 className="font-display font-bold text-xs uppercase tracking-[0.18em] text-[#F5B041]">
-                {newsletterTitle}
-              </h3>
-              <p className="text-sm text-white/80 leading-relaxed">
-                {newsletterDescription}
-              </p>
-
-              <form
-                onSubmit={handleSubscribe}
-                className="flex items-center bg-white/10 border border-white/20 rounded-full p-1 focus-within:border-[#E08E26] transition-colors"
-              >
-                <input
-                  type="email"
-                  required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder={newsletterPlaceholder}
-                  className="w-full bg-transparent px-4 py-2 text-sm text-white placeholder-white/55 outline-none"
-                />
-                <button
-                  type="submit"
-                  aria-label="Subscribe"
-                  className="w-9 h-9 shrink-0 rounded-full bg-[#E08E26] hover:bg-[#C97B18] text-white flex items-center justify-center transition-colors"
-                >
-                  <ArrowRightIcon className="w-4 h-4" />
-                </button>
-              </form>
-
-              {subscribed && (
-                <p className="text-xs text-[#F5B041] font-medium">
-                  {newsletterSuccessPrefix} {brand.name} {newsletterSuccessSuffix}
-                </p>
-              )}
 
               <div className="pt-2 flex items-center gap-2.5">
                 <span className="text-xs text-white/60 mr-1">{followLabel}</span>
