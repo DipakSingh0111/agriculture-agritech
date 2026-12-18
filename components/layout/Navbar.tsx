@@ -24,6 +24,7 @@ export function Navbar({ data }: NavbarSectionProps) {
   useEffect(() => {
     setMobileOpen(false);
     setOpenDropdown(null);
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" as ScrollBehavior });
   }, [pathname]);
 
   if (!data) return null;

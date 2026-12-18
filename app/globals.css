@@ -20,8 +20,8 @@
   --color-gold-accent: var(--gold-accent);
   --color-gold-hover: var(--gold-hover);
   --color-cream-surface: var(--cream-surface);
-  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-display: "Outfit", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-open-sans), "Open Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-open-sans), "Open Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
