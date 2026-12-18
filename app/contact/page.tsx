@@ -140,15 +140,17 @@ export default function ContactPage() {
                       className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:border-[#0B3B2E]"
                     />
                   </div>
-                  <button
-                    type="submit"
-                    className="inline-flex items-center gap-2.5 bg-[#0B3B2E] hover:bg-[#114B3B] text-white font-semibold text-sm pl-6 pr-2.5 py-2.5 rounded-full transition-colors"
-                  >
-                    <span>{CONTACT_CONTENT.form.submitLabel}</span>
-                    <span className="w-8 h-8 rounded-full bg-[#E08E26] flex items-center justify-center">
-                      <ArrowRightIcon className="w-4 h-4" />
-                    </span>
-                  </button>
+                  <div className="pt-1">
+                    <button
+                      type="submit"
+                      className="group w-full sm:w-auto sm:min-w-[200px] inline-flex items-center justify-center gap-3 bg-[#0B3B2E] hover:bg-[#114B3B] text-white font-semibold text-sm pl-7 pr-2.5 py-2.5 rounded-full shadow-md shadow-[#0B3B2E]/15 hover:shadow-lg hover:shadow-[#0B3B2E]/25 active:scale-[0.98] transition-all duration-300 cursor-pointer"
+                    >
+                      <span>{CONTACT_CONTENT.form.submitLabel}</span>
+                      <span className="w-8 h-8 rounded-full bg-[#E08E26] group-hover:bg-[#C97B18] flex items-center justify-center transition-colors duration-300">
+                        <ArrowRightIcon className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5" />
+                      </span>
+                    </button>
+                  </div>
                 </form>
               )}
             </div>

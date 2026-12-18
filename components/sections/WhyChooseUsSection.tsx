@@ -19,7 +19,7 @@ export function WhyChooseUsSection({
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <Reveal direction="left" className="lg:col-span-5">
+        <Reveal direction="left" className="lg:col-span-5 order-2 lg:order-1">
           <div
             className={`group rounded-3xl overflow-hidden shadow-2xl border ${
               isDark
@@ -35,7 +35,7 @@ export function WhyChooseUsSection({
           </div>
         </Reveal>
 
-        <div className="lg:col-span-7 space-y-6">
+        <div className="lg:col-span-7 space-y-6 order-1 lg:order-2">
           <Reveal direction="right">
             <SectionHeading
               eyebrow={eyebrow}

@@ -154,7 +154,7 @@
             "AgriVantaGlobal1": {
               "name": "AgriVanta",
               "tagline": "Growing a Smarter Future",
-              "email": "info@xyz",
+              "email": "info@xyz.com",
               "phone": "+91 00000 00000",
               "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
               "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",
@@ -172,7 +172,7 @@
               "brand": {
                 "name": "AgriVanta",
                 "tagline": "Growing a Smarter Future",
-                "email": "info@xyz",
+                "email": "info@xyz.com",
                 "phone": "+91 00000 00000",
                 "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
                 "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",
@@ -1851,7 +1851,7 @@
                 "fullNameLabel": "Full Name",
                 "fullNamePlaceholder": "Rajesh Patel",
                 "emailLabel": "Email Address",
-                "emailPlaceholder": "info@xyz",
+                "emailPlaceholder": "info@xyz.com",
                 "farmSizeLabel": "Farm Size (Acres)",
                 "farmSizePlaceholder": "e.g. 250 Acres",
                 "interestLabel": "Area of Interest",
@@ -2390,7 +2390,7 @@
               "brand": {
                 "name": "AgriVanta",
                 "tagline": "Growing a Smarter Future",
-                "email": "info@xyz",
+                "email": "info@xyz.com",
                 "phone": "+91 00000 00000",
                 "address": "1240 Heartland Ave, Suite 200, Des Moines, IA 50309, USA",
                 "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",

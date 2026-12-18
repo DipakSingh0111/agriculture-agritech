@@ -24,6 +24,14 @@
   --font-display: "Outfit", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
 html {
   scroll-behavior: smooth;
 }

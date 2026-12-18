@@ -20,7 +20,7 @@ export function PageHero({ title, breadcrumbs, image }: PageHeroProps) {
     sectionsData.PageHero?.variants?.AgriVantaPageHero1?.bannerImage ??
     "/images/hero-sprout.jpg";
   return (
-    <section className="relative overflow-hidden bg-[#0B3B2E] text-white h-[260px] sm:h-[300px] flex items-center">
+    <section className="relative overflow-hidden bg-[#0B3B2E] text-white min-h-[190px] sm:min-h-[260px] lg:min-h-[300px] py-10 sm:py-12 flex items-center">
       <motion.div
         initial={{ scale: 1.06, opacity: 0.2 }}
         animate={{ scale: 1, opacity: 0.35 }}
@@ -28,15 +28,15 @@ export function PageHero({ title, breadcrumbs, image }: PageHeroProps) {
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url('${bannerImage}')` }}
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-[#07261E]/95 via-[#0B3B2E]/85 to-[#114B3B]/75" />
+      <div className="absolute inset-0 bg-gradient-to-b sm:bg-gradient-to-r from-[#061D17]/95 via-[#0B3B2E]/85 to-[#114B3B]/75" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col items-center text-center sm:items-start sm:text-left">
         <motion.nav
           aria-label="Breadcrumb"
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="inline-flex flex-wrap items-center gap-1.5 bg-white/10 backdrop-blur-md border border-white/15 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-emerald-100/85 mb-4"
+          className="inline-flex flex-wrap items-center justify-center sm:justify-start gap-1.5 bg-white/10 backdrop-blur-md border border-white/15 rounded-full px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-medium text-emerald-100/90 mb-3.5 sm:mb-4 shadow-sm"
         >
           {breadcrumbs.map((crumb, idx) => (
             <React.Fragment key={crumb.label}>
@@ -64,10 +64,17 @@ export function PageHero({ title, breadcrumbs, image }: PageHeroProps) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="font-display font-bold text-2xl sm:text-4xl lg:text-5xl uppercase tracking-tight leading-tight max-w-3xl truncate"
+          className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl uppercase tracking-tight leading-[1.08] max-w-3xl"
         >
           {title}
         </motion.h1>
+
+        <motion.div
+          initial={{ scaleX: 0, opacity: 0 }}
+          animate={{ scaleX: 1, opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+          className="w-14 h-1 rounded-full bg-[#E08E26] mt-3 sm:mt-4 origin-center sm:origin-left"
+        />
       </div>
     </section>
   );
