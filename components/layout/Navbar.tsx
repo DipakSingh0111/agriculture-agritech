@@ -3,8 +3,8 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { NAV_ITEMS } from "@/lib/site-data";
-import { ArrowRightIcon, ChevronDownIcon, MenuIcon, XIcon } from "./Icons";
+import { NAV_ITEMS, SITE_BRAND } from "@/lib/site-data";
+import { ArrowRightIcon, ChevronDownIcon, MenuIcon, XIcon } from "@/components/ui/Icons";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -31,55 +31,55 @@ export function Navbar() {
         {/* Brand Logo */}
         <Link href="/" className="flex items-center shrink-0 group">
           <img
-            src="/images/navbar_logo.png"
-            alt="AgriVanta"
+            src={SITE_BRAND.navbarLogo}
+            alt={SITE_BRAND.name}
             className="h-16 sm:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
           />
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex items-center gap-1.5">
           {NAV_ITEMS.map((item) => {
             const isActive =
               item.href === "/"
                 ? pathname === "/"
                 : pathname.startsWith(item.href);
 
+            const navLinkBase =
+              "relative inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-semibold transition-all duration-300 ease-out after:content-[''] after:absolute after:bottom-1 after:left-4 after:right-4 after:h-[2px] after:rounded-full after:bg-[#E08E26] after:transition-transform after:duration-300 after:ease-out";
+            const navLinkState = isActive
+              ? "text-[#0B3B2E] bg-[#EEF4F0] after:scale-x-100"
+              : "text-slate-700 hover:text-[#0B3B2E] hover:bg-[#EEF4F0]/75 hover:-translate-y-0.5 after:scale-x-0 hover:after:scale-x-100";
+
             if (item.children) {
               return (
                 <div
                   key={item.label}
-                  className="relative"
+                  className="relative group"
                   onMouseEnter={() => setOpenDropdown(item.label)}
                   onMouseLeave={() => setOpenDropdown(null)}
                 >
-                  <Link
-                    href={item.href}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-sm font-medium transition-colors ${
-                      isActive
-                        ? "text-[#0B3B2E] bg-[#EEF4F0]"
-                        : "text-slate-700 hover:text-[#0B3B2E] hover:bg-slate-50"
-                    }`}
-                  >
-                    {item.label}
-                    <ChevronDownIcon className="w-4 h-4 opacity-75" />
+                  <Link href={item.href} className={`${navLinkBase} ${navLinkState}`}>
+                    <span>{item.label}</span>
+                    <ChevronDownIcon
+                      className={`w-4 h-4 opacity-75 transition-transform duration-300 ${
+                        openDropdown === item.label ? "rotate-180 text-[#E08E26]" : ""
+                      }`}
+                    />
                   </Link>
 
                   {openDropdown === item.label && (
-                    <div className="absolute left-0 top-full pt-2 w-72 z-50 animate-scale-in">
+                    <div className="absolute left-0 top-full pt-2.5 w-72 z-50 animate-scale-in">
                       <div className="bg-white rounded-2xl shadow-xl border border-emerald-950/10 p-2">
                         {item.children.map((child) => (
                           <Link
                             key={child.href}
                             href={child.href}
                             onClick={() => setOpenDropdown(null)}
-                            className="block px-3.5 py-2.5 rounded-xl hover:bg-[#EEF4F0] transition-colors group"
+                            className="block px-3.5 py-2.5 rounded-xl hover:bg-[#EEF4F0] hover:translate-x-1 transition-all duration-200 group/item"
                           >
-                            <div className="text-sm font-semibold text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
+                            <div className="text-sm font-semibold text-[#0B3B2E] group-hover/item:text-[#E08E26] transition-colors">
                               {child.label}
-                            </div>
-                            <div className="text-xs text-slate-500 mt-0.5 line-clamp-1">
-                              {child.description}
                             </div>
                           </Link>
                         ))}
@@ -94,11 +94,7 @@ export function Navbar() {
               <Link
                 key={item.label}
                 href={item.href}
-                className={`px-3.5 py-2 rounded-full text-sm font-medium transition-colors ${
-                  isActive
-                    ? "text-[#0B3B2E] bg-[#EEF4F0]"
-                    : "text-slate-700 hover:text-[#0B3B2E] hover:bg-slate-50"
-                }`}
+                className={`${navLinkBase} ${navLinkState}`}
               >
                 {item.label}
               </Link>
@@ -109,10 +105,10 @@ export function Navbar() {
         {/* Right Actions */}
         <div className="flex items-center gap-3">
           <Link
-            href="/contact"
+            href={SITE_BRAND.ctaHref}
             className="hidden sm:inline-flex items-center gap-2.5 bg-[#E08E26] hover:bg-[#C97B18] text-white font-semibold text-sm pl-5 pr-2 py-1.5 rounded-full transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 group"
           >
-            <span>Get in Touch</span>
+            <span>{SITE_BRAND.ctaLabel}</span>
             <span className="w-8 h-8 rounded-full bg-[#0B3B2E] text-white flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5">
               <ArrowRightIcon className="w-4 h-4" />
             </span>
@@ -159,11 +155,11 @@ export function Navbar() {
           ))}
           <div className="pt-3 border-t border-slate-100">
             <Link
-              href="/contact"
+              href={SITE_BRAND.ctaHref}
               onClick={() => setMobileOpen(false)}
               className="flex items-center justify-center gap-2 w-full bg-[#0B3B2E] text-white font-semibold py-3 rounded-full"
             >
-              <span>Get in Touch</span>
+              <span>{SITE_BRAND.ctaLabel}</span>
               <ArrowRightIcon className="w-4 h-4" />
             </Link>
           </div>

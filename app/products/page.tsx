@@ -1,8 +1,9 @@
 import React from "react";
 import Link from "next/link";
-import { PageHero } from "@/components/PageHero";
+import { PageHero } from "@/components/layout/PageHero";
 import { PRODUCTS_DATA } from "@/lib/site-data";
-import { ArrowRightIcon } from "@/components/Icons";
+import { ArrowRightIcon } from "@/components/ui/Icons";
+import { Reveal } from "@/components/ui/Motion";
 
 export const metadata = {
   title: "Products Catalog | TerraPulse AgriTech",
@@ -19,12 +20,12 @@ export default function ProductsPage() {
 
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
-          {PRODUCTS_DATA.map((p) => (
-            <Link
-              key={p.slug}
-              href={p.href}
-              className="group rounded-3xl overflow-hidden border border-emerald-950/10 bg-[#F7F9F5] hover:border-[#E08E26] hover:shadow-xl transition-all flex flex-col"
-            >
+          {PRODUCTS_DATA.map((p, idx) => (
+            <Reveal key={p.slug} delay={idx * 80}>
+              <Link
+                href={p.href}
+                className="group card-smooth rounded-3xl overflow-hidden border border-emerald-950/10 bg-[#F7F9F5] hover:border-[#E08E26] hover:bg-white hover:shadow-xl transition-all flex flex-col h-full"
+              >
               <div className="h-60 overflow-hidden relative">
                 <img
                   src={p.image}
@@ -50,7 +51,8 @@ export default function ProductsPage() {
                   <ArrowRightIcon className="w-4 h-4" />
                 </div>
               </div>
-            </Link>
+              </Link>
+            </Reveal>
           ))}
         </div>
       </section>

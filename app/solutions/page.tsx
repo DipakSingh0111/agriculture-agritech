@@ -1,9 +1,9 @@
 import React from "react";
-import Link from "next/link";
-import { PageHero } from "@/components/PageHero";
-import { SOLUTIONS_DATA } from "@/lib/site-data";
-import { ArrowRightIcon, CheckCircleIcon } from "@/components/Icons";
-import { Reveal } from "@/components/Motion";
+import { PageHero } from "@/components/layout/PageHero";
+import { SOLUTIONS_DATA, SOLUTIONS_PAGE_CONTENT } from "@/lib/site-data";
+import { CheckCircleIcon } from "@/components/ui/Icons";
+import { Reveal } from "@/components/ui/Motion";
+import { PillButton } from "@/components/ui/PillButton";
 
 export const metadata = {
   title: "Solutions | AgriVanta",
@@ -15,7 +15,7 @@ export default function SolutionsPage() {
   return (
     <div>
       <PageHero
-        title="AGRO SOLUTIONS"
+        title={SOLUTIONS_PAGE_CONTENT.pageTitle}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Solutions" }]}
       />
 
@@ -24,11 +24,11 @@ export default function SolutionsPage() {
           <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-slate-200">
             <div>
               <h2 className="font-display font-bold text-3xl sm:text-4xl uppercase text-[#0B3B2E] tracking-tight">
-                END-TO-END FARMING SOLUTIONS
+                {SOLUTIONS_PAGE_CONTENT.heading}
               </h2>
             </div>
             <p className="text-sm text-slate-600 max-w-md">
-              Science-backed genetics, biological protection, autonomous field tech, and hands-on agronomy advisory tailored for modern growers.
+              {SOLUTIONS_PAGE_CONTENT.subheading}
             </p>
           </Reveal>
 
@@ -83,7 +83,7 @@ export default function SolutionsPage() {
                             0{idx + 1}
                           </span>
                           <span className="text-[11px] font-bold uppercase tracking-widest text-[#E08E26]">
-                            AgriVanta Solution
+                            {SOLUTIONS_PAGE_CONTENT.cardLabel}
                           </span>
                         </div>
 
@@ -109,15 +109,11 @@ export default function SolutionsPage() {
                         </div>
 
                         <div className="pt-2">
-                          <Link
-                            href={item.href}
-                            className="inline-flex items-center gap-2.5 bg-[#0B3B2E] hover:bg-[#114B3B] text-white font-semibold text-sm pl-5 pr-2 py-2 rounded-full transition-all duration-300 hover:-translate-y-0.5 shadow-sm"
-                          >
-                            <span>Explore {item.title}</span>
-                            <span className="w-7 h-7 rounded-full bg-[#E08E26] flex items-center justify-center">
-                              <ArrowRightIcon className="w-3.5 h-3.5" />
-                            </span>
-                          </Link>
+                          <PillButton
+                            href="/contact"
+                            label={`Explore ${item.title}`}
+                            size="sm"
+                          />
                         </div>
                       </div>
                     </div>

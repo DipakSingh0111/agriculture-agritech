@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import { motion, MotionConfig } from "framer-motion";
 
 interface RevealProps {
   children: React.ReactNode;
@@ -15,48 +16,49 @@ export function Reveal({
   delay = 0,
   direction = "up",
 }: RevealProps) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.unobserve(el);
-        }
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
-
-  const hiddenTransform =
+  const initialOffset =
     direction === "up"
-      ? "translate-y-7"
+      ? { y: 28, x: 0 }
       : direction === "left"
-      ? "-translate-x-7"
+      ? { x: -28, y: 0 }
       : direction === "right"
-      ? "translate-x-7"
-      : "";
+      ? { x: 28, y: 0 }
+      : { x: 0, y: 0 };
 
   return (
-    <div
-      ref={ref}
-      style={{ transitionDelay: `${delay}ms` }}
-      className={`transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-        visible
-          ? "opacity-100 translate-y-0 translate-x-0"
-          : `opacity-0 ${hiddenTransform}`
-      } ${className}`}
+    <MotionConfig reducedMotion="user">
+      <motion.div
+        initial={{ opacity: 0, ...initialOffset }}
+        whileInView={{ opacity: 1, x: 0, y: 0 }}
+        viewport={{ once: true, amount: 0.12 }}
+        transition={{
+          duration: 0.65,
+          delay: delay / 1000,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+        className={className}
+      >
+        {children}
+      </motion.div>
+    </MotionConfig>
+  );
+}
+
+export function MotionHoverCard({
+  children,
+  className = "",
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <motion.div
+      whileHover={{ y: -5 }}
+      transition={{ type: "spring", stiffness: 280, damping: 22 }}
+      className={className}
     >
       {children}
-    </div>
+    </motion.div>
   );
 }
 

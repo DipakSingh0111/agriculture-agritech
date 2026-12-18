@@ -2,8 +2,10 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { PageHero } from "@/components/PageHero";
-import { ArrowRightIcon } from "@/components/Icons";
+import { PageHero } from "@/components/layout/PageHero";
+import { RESOURCES_CONTENT } from "@/lib/site-data";
+import { ArrowRightIcon } from "@/components/ui/Icons";
+import { Reveal } from "@/components/ui/Motion";
 
 export default function ResourcesPage() {
   const [acres, setAcres] = useState(250);
@@ -13,21 +15,21 @@ export default function ResourcesPage() {
   return (
     <div>
       <PageHero
-        title="RESOURCES HUB"
+        title={RESOURCES_CONTENT.pageTitle}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Resources" }]}
       />
 
       <section className="py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-6 space-y-5">
+          <Reveal direction="left" className="lg:col-span-6 space-y-5">
             <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#E08E26]">
-              Interactive Estimator
+              {RESOURCES_CONTENT.eyebrow}
             </span>
             <h2 className="font-display font-bold text-3xl uppercase text-[#0B3B2E]">
-              ESTIMATE YOUR SEASONAL SAVINGS
+              {RESOURCES_CONTENT.title}
             </h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Adjust your cultivated acreage below to see projected annual water conservation and fertilizer input cost savings using TerraPulse telemetry.
+              {RESOURCES_CONTENT.description}
             </p>
             <div className="pt-2">
               <label className="block text-sm font-semibold text-[#0B3B2E] mb-2">
@@ -43,9 +45,9 @@ export default function ResourcesPage() {
                 className="w-full accent-[#0B3B2E]"
               />
             </div>
-          </div>
+          </Reveal>
 
-          <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <Reveal direction="right" delay={100} className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="rounded-3xl bg-[#0B3B2E] text-white p-7">
               <div className="text-xs uppercase tracking-wider text-[#F5B041] font-semibold">
                 Projected Water Saved
@@ -64,18 +66,13 @@ export default function ResourcesPage() {
               </div>
               <div className="mt-1 text-xs text-slate-500">Fertilizer &amp; spray optimization</div>
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
 
       <section className="py-16 bg-[#F7F9F5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[
-            { title: "Farmer Case Studies", href: "/resources/case-studies", desc: "Real yield and ROI outcomes across corn, soy, and horticulture." },
-            { title: "Sustainability & Carbon", href: "/resources/sustainability", desc: "How regenerative practices sequester soil carbon and cut runoff." },
-            { title: "News & Insights", href: "/insights", desc: "Weekly agronomy briefs and field trial publications." },
-            { title: "Frequently Asked Questions", href: "/resources/faq", desc: "Answers on installation, connectivity, and support." },
-          ].map((card) => (
+          {RESOURCES_CONTENT.cards.map((card) => (
             <Link
               key={card.href}
               href={card.href}

@@ -1,8 +1,9 @@
 import React from "react";
 import Link from "next/link";
-import { PageHero } from "@/components/PageHero";
+import { PageHero } from "@/components/layout/PageHero";
 import { INSIGHTS_DATA } from "@/lib/site-data";
-import { ArrowRightIcon } from "@/components/Icons";
+import { ArrowRightIcon } from "@/components/ui/Icons";
+import { Reveal } from "@/components/ui/Motion";
 
 export const metadata = {
   title: "News & Insights | TerraPulse AgriTech",
@@ -19,8 +20,9 @@ export default function InsightsPage() {
 
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
-          {INSIGHTS_DATA.map((post) => (
-            <Link key={post.slug} href={post.href} className="group flex flex-col">
+          {INSIGHTS_DATA.map((post, idx) => (
+            <Reveal key={post.slug} delay={idx * 70}>
+              <Link href={post.href} className="group card-smooth flex flex-col h-full">
               <div className="overflow-hidden rounded-2xl aspect-[16/10] bg-slate-100 border border-slate-200">
                 <img
                   src={post.image}
@@ -40,7 +42,8 @@ export default function InsightsPage() {
               <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#0B3B2E]">
                 Read More <ArrowRightIcon className="w-3.5 h-3.5" />
               </span>
-            </Link>
+              </Link>
+            </Reveal>
           ))}
         </div>
       </section>

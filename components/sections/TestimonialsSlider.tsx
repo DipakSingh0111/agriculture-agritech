@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { ChevronLeftIcon, ChevronRightIcon, StarIcon } from "./Icons";
+import { TESTIMONIALS_DATA } from "@/lib/site-data";
+import { ChevronLeftIcon, ChevronRightIcon, StarIcon } from "@/components/ui/Icons";
 
 export interface TestimonialItem {
   quote: string;
@@ -10,49 +11,6 @@ export interface TestimonialItem {
   crop: string;
   image: string;
 }
-
-const TESTIMONIALS: TestimonialItem[] = [
-  {
-    quote:
-      "AgriVanta's soil moisture telemetry and variable-rate nitrogen prescriptions cut our synthetic urea use by 36% while delivering our highest corn yield in 12 years.",
-    name: "Rajesh Patel",
-    role: "Greenridge Valley Farms • 1,400 Acres",
-    crop: "Corn & Soybeans",
-    image: "/images/farmer-tablet.jpg",
-  },
-  {
-    quote:
-      "Automated subsurface drip valves triggered by root-zone sensors saved 42% irrigation water across our orchards without compromising fruit size or brix levels.",
-    name: "Elena Morales",
-    role: "Suncrest Orchards • 620 Acres",
-    crop: "Citrus & Almonds",
-    image: "/images/fresh-produce.jpg",
-  },
-  {
-    quote:
-      "Early multispectral drone scouting caught fungal stress 6 days before it was visible to the eye, saving over 85% of our seasonal wheat crop from blight loss.",
-    name: "Vikram Singh",
-    role: "Veridian Agro Co-op • 2,800 Acres",
-    crop: "Wheat & Basmati",
-    image: "/images/abundant-harvest.jpg",
-  },
-  {
-    quote:
-      "Switching to MicroBloom microbials and AgriVanta's foliar schedule boosted our greenhouse organic matter by 1.9% and improved export-grade packout rates.",
-    name: "Meera Kulkarni",
-    role: "Sahyadri Fresh Farms • 380 Acres",
-    crop: "Horticulture",
-    image: "/images/seeds-planting.jpg",
-  },
-  {
-    quote:
-      "With RTK auto-steer retrofits and unified Farm OS telemetry, our planting overlap dropped to near zero—saving fuel, seed, and 18 hours of labor every week.",
-    name: "David Lindholm",
-    role: "Prairie Ridge Estates • 3,200 Acres",
-    crop: "Canola & Barley",
-    image: "/images/tractor-field.jpg",
-  },
-];
 
 export function TestimonialsSlider() {
   const [index, setIndex] = useState(0);
@@ -74,7 +32,7 @@ export function TestimonialsSlider() {
     return () => window.removeEventListener("resize", updateVisible);
   }, []);
 
-  const maxIndex = Math.max(0, TESTIMONIALS.length - visibleCount);
+  const maxIndex = Math.max(0, TESTIMONIALS_DATA.length - visibleCount);
 
   useEffect(() => {
     if (index > maxIndex) {
@@ -112,7 +70,7 @@ export function TestimonialsSlider() {
             transform: `translateX(-${(index * 100) / visibleCount}%)`,
           }}
         >
-          {TESTIMONIALS.map((t) => (
+          {TESTIMONIALS_DATA.map((t) => (
             <div
               key={t.name}
               style={{ flex: `0 0 ${100 / visibleCount}%` }}

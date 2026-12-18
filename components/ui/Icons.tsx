@@ -21,7 +21,11 @@ import {
   LuChevronRight,
   LuCircleCheck,
   LuGlobe,
+  LuHouse,
   LuLayers,
+  LuLinkedin,
+  LuInstagram,
+  LuYoutube,
   LuStar,
 } from "react-icons/lu";
 
@@ -113,10 +117,26 @@ export function GlobeIcon({ className = "w-5 h-5" }: IconProps) {
   return <LuGlobe className={className} />;
 }
 
+export function HomeIcon({ className = "w-4 h-4" }: IconProps) {
+  return <LuHouse className={className} />;
+}
+
 export function LayersIcon({ className = "w-5 h-5" }: IconProps) {
   return <LuLayers className={className} />;
 }
 
 export function StarIcon({ className = "w-4 h-4" }: IconProps) {
   return <LuStar className={className} />;
+}
+
+export function LinkedinIcon({ className = "w-4 h-4" }: IconProps) {
+  return <LuLinkedin className={className} />;
+}
+
+export function InstagramIcon({ className = "w-4 h-4" }: IconProps) {
+  return <LuInstagram className={className} />;
+}
+
+export function YoutubeIcon({ className = "w-4 h-4" }: IconProps) {
+  return <LuYoutube className={className} />;
 }

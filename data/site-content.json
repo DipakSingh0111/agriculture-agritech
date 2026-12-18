@@ -1,0 +1,851 @@
+{
+  "brand": {
+    "name": "AgriVanta",
+    "tagline": "Growing a Smarter Future",
+    "email": "hello@agrivanta.ag",
+    "phone": "+1 (800) 555-0194",
+    "address": "420 Precision Way, Des Moines, IA 50309",
+    "copyright": "Copyright 2026 AgriVanta. All rights reserved. Powered by Lestow.",
+    "navbarLogo": "/images/navbar_logo.png",
+    "footerLogo": "/images/footer_logo.png",
+    "ctaLabel": "Contact",
+    "ctaHref": "/contact"
+  },
+  "pageHero": {
+    "bannerImage": "/images/hero-sprout.jpg"
+  },
+  "navItems": [
+    { "label": "Home", "href": "/" },
+    { "label": "About Us", "href": "/about" },
+    { "label": "Solutions", "href": "/solutions" },
+    { "label": "Services", "href": "/services" },
+    {
+      "label": "Resources",
+      "href": "/resources",
+      "children": [
+        { "label": "Gallery", "href": "/resources/gallery" },
+        { "label": "Why Choose Us", "href": "/resources/why-choose-us" },
+        { "label": "Mission & Vision", "href": "/resources/mission-vision" },
+        { "label": "FAQ", "href": "/resources/faq" },
+        { "label": "Careers", "href": "/careers" }
+      ]
+    },
+    { "label": "Our Blog", "href": "/blog" },
+    { "label": "Our Team", "href": "/team" }
+  ],
+  "footer": {
+    "backgroundImage": "/images/hero-sprout.jpg",
+    "description": "Empowering modern growers with precision IoT telemetry, resilient seed genetics, and sustainable crop intelligence for higher-margin harvests.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Solutions", "href": "/solutions" },
+      { "label": "Products", "href": "/products" },
+      { "label": "Resources", "href": "/resources" },
+      { "label": "Careers", "href": "/careers" }
+    ],
+    "servicesTitle": "Our Services",
+    "serviceLinks": [
+      "Nutrient Management",
+      "Crop Planning",
+      "Farm Mechanization",
+      "Irrigation & Water",
+      "Post-Harvest Access",
+      "Precision Farming"
+    ],
+    "newsletterTitle": "Agronomy Brief",
+    "newsletterDescription": "Get weekly precision farming insights, yield reports, and product updates.",
+    "newsletterPlaceholder": "Enter your email",
+    "newsletterSuccessPrefix": "Subscribed! Welcome to the",
+    "newsletterSuccessSuffix": "Agronomy Brief.",
+    "followLabel": "Follow:",
+    "socialLinks": [
+      { "platform": "linkedin", "label": "LinkedIn", "href": "#linkedin" },
+      { "platform": "instagram", "label": "Instagram", "href": "#instagram" },
+      { "platform": "youtube", "label": "YouTube", "href": "#youtube" }
+    ],
+    "legalLinks": [
+      { "label": "Sustainability Charter", "href": "/resources/sustainability" },
+      { "label": "FAQ", "href": "/resources/faq" },
+      { "label": "Support Desk", "href": "/contact" }
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Growing a Smarter Future",
+      "titleLine1": "CULTIVATING A",
+      "titleLine2": "SMARTER",
+      "titleLine3": "TOMORROW",
+      "description": "Empowering progressive farmers with autonomous field intelligence, resilient seed genetics, and regenerative agronomy for healthier soils and higher-margin harvests.",
+      "backgroundImage": "/images/hero-sprout.jpg",
+      "pills": [
+        { "label": "Precision Agri-Inputs", "href": "/solutions", "icon": "sprout" },
+        { "label": "Autonomous Farm Tech", "href": "/solutions", "icon": "tractor" },
+        { "label": "Regenerative Practices", "href": "/resources/sustainability", "icon": "leaf" }
+      ]
+    },
+    "about": {
+      "eyebrow": "About AgriVanta",
+      "title": "SMART AGRICULTURE SOLUTIONS",
+      "description": "At AgriVanta, we unite biological agronomy, satellite telemetry, and autonomous machinery to transform modern farming. From lab-verified microbial inputs to real-time root-zone analytics, we help growers reduce waste, protect soil capital, and achieve predictable, high-yield harvests.",
+      "highlights": [
+        "Climate-resilient hybrid seeds & biological soil enhancers",
+        "Real-time IoT moisture, pH, and NPK root-zone telemetry",
+        "End-to-end agronomy support from sowing to harvest"
+      ],
+      "ctaLabel": "Read More",
+      "ctaHref": "/about",
+      "image": "/images/tractor-field.jpg",
+      "imageAlt": "Smart precision tractor operating in sunlit crop rows"
+    },
+    "whyChooseUs": {
+      "eyebrow": "Why Choose Us",
+      "title": "THE SCIENCE-FIRST ADVANTAGE FOR MODERN GROWERS",
+      "description": "We combine biological inputs, field sensors, autonomous drones, and market linkage into one accountable partnership.",
+      "image": "/images/agri-drone.jpg",
+      "imageAlt": "Autonomous AgriTech drone over crops",
+      "items": [
+        {
+          "title": "Lab-Verified Agronomy",
+          "desc": "Every microbial input and seed coating is backed by 20+ years of multi-climate field trials.",
+          "icon": "sprout"
+        },
+        {
+          "title": "Zero-Guesswork Telemetry",
+          "desc": "LoRaWAN root-zone probes and 48-hour satellite NDVI deliver exact irrigation and NPK alerts.",
+          "icon": "cpu"
+        },
+        {
+          "title": "Measurable 1-Season ROI",
+          "desc": "Growers see +28% average harvest uplift alongside 35–40% savings in water and fertilizer.",
+          "icon": "trending"
+        },
+        {
+          "title": "24/7 Regional Support",
+          "desc": "Dedicated local agronomists and drone technicians support you from sowing to market offtake.",
+          "icon": "users"
+        }
+      ]
+    },
+    "servicesSection": {
+      "eyebrow": "Our Services",
+      "title": "YOUR TRUSTED PARTNER IN AGRICULTURE",
+      "description": "End-to-end agro-intelligence and field execution services designed for healthier crops, lower input costs, and dependable market access.",
+      "ctaLabel": "Explore Services",
+      "ctaHref": "/services"
+    },
+    "testimonialsSection": {
+      "eyebrow": "Testimonials",
+      "title": "FARMER TESTIMONIALS",
+      "ctaLabel": "Read Our Blog",
+      "ctaHref": "/blog"
+    },
+    "blogSection": {
+      "eyebrow": "Our Blog",
+      "title": "EXPLORE OUR LATEST NEWS & INSIGHTS",
+      "ctaLabel": "View All Articles",
+      "ctaHref": "/insights",
+      "readMoreLabel": "Read More"
+    },
+    "ctaBanner": {
+      "eyebrow": "Start Your Precision Journey",
+      "title": "READY TO GROW SMARTER THIS SEASON?",
+      "description": "Book a free field assessment with our agronomy team and discover how AgriVanta can boost yields while cutting water and input costs.",
+      "backgroundImage": "/images/smart-irrigation.jpg",
+      "primaryCtaLabel": "Book Free Audit",
+      "primaryCtaHref": "/contact"
+    }
+  },
+  "aboutPage": {
+    "pageTitle": "ABOUT AGRIVANTA",
+    "whoWeAre": {
+      "eyebrow": "Who We Are",
+      "title": "EVERY ACRE DESERVES PRECISION",
+      "description": "Global food systems face rising climate volatility and tighter input margins. We believe the answer isn't heavier chemistry—it's sharper intelligence. By combining living-soil microbials with real-time sensor telemetry, growers produce more with 35% fewer synthetic inputs.",
+      "highlights": [
+        "10,000+ progressive farms supported across 18 regions",
+        "4.2 million acres monitored via satellite & IoT probes",
+        "40% average water reduction with automated drip telemetry"
+      ],
+      "image": "/images/farmer-tablet.jpg",
+      "imageAlt": "Farmer using AgriVanta tablet"
+    },
+    "visionMissionHeader": {
+      "eyebrow": "Purpose & Direction",
+      "title": "OUR VISION & MISSION",
+      "description": "Guided by regenerative science and farmer-first engineering, every innovation we build serves long-term soil health and farm profitability."
+    },
+    "vision": {
+      "eyebrow": "Looking Ahead",
+      "title": "Our Vision",
+      "description": "To build a climate-resilient global agricultural ecosystem where every farm—whether a 5-acre family plot or a 5,000-acre enterprise—achieves regenerative abundance through real-time soil and crop intelligence.",
+      "image": "/images/hero-sprout.jpg",
+      "imageAlt": "Our Vision — Regenerative green future",
+      "points": [
+        "Net-positive soil organic carbon across 10M+ acres by 2030",
+        "Zero-runoff watershed protection in every partner region"
+      ]
+    },
+    "mission": {
+      "eyebrow": "Daily Commitment",
+      "title": "Our Mission",
+      "description": "To equip farmers with accessible IoT telemetry, biological soil enhancers, and autonomous precision robotics that eliminate input guesswork, protect biodiversity, and deliver predictable, high-margin harvests every season.",
+      "image": "/images/seeds-planting.jpg",
+      "imageAlt": "Our Mission — Empowering growers",
+      "points": [
+        "Cut water & synthetic fertilizer usage by 35–40% per acre",
+        "Deliver hands-on agronomy & direct B2B market access"
+      ]
+    },
+    "whyChooseUs": {
+      "eyebrow": "Why Choose AgriVanta",
+      "title": "THE SCIENCE-FIRST ADVANTAGE FOR MODERN GROWERS",
+      "description": "Unlike fragmented tool vendors, AgriVanta unifies biological inputs, field sensors, autonomous drones, and market linkage into one accountable partnership.",
+      "image": "/images/agri-drone.jpg",
+      "imageAlt": "Autonomous AgriTech drone over crops",
+      "items": [
+        {
+          "title": "Lab-Verified Agronomy",
+          "desc": "Every seed coating and microbial input is backed by 20+ years of multi-climate field trials and soil spectroscopy.",
+          "icon": "sprout"
+        },
+        {
+          "title": "Zero-Guesswork Telemetry",
+          "desc": "LoRaWAN root-zone probes and 48-hour satellite NDVI deliver exact irrigation and NPK alerts straight to your phone.",
+          "icon": "cpu"
+        },
+        {
+          "title": "Measurable 1-Season ROI",
+          "desc": "Growers see an average +28% harvest uplift alongside 35–40% reductions in water and synthetic fertilizer costs.",
+          "icon": "trending"
+        },
+        {
+          "title": "24/7 Regional Field Support",
+          "desc": "Dedicated local agronomists and certified drone technicians assist you from pre-sowing soil prep to post-harvest offtake.",
+          "icon": "users"
+        }
+      ]
+    }
+  },
+  "solutionsPage": {
+    "pageTitle": "AGRO SOLUTIONS",
+    "heading": "END-TO-END FARMING SOLUTIONS",
+    "subheading": "Science-backed genetics, biological protection, autonomous field tech, and hands-on agronomy advisory tailored for modern growers.",
+    "cardLabel": "AgriVanta Solution"
+  },
+  "solutions": [
+    {
+      "slug": "quality-seeds",
+      "href": "/solutions",
+      "title": "QUALITY SEEDS",
+      "shortDesc": "High-germination climate-resilient seeds engineered for stronger root architecture and superior yields.",
+      "image": "/images/seeds-planting.jpg",
+      "badge": "98.4% Germination",
+      "highlights": [
+        "Drought-tolerant & salinity-resistant hybrid cultivars",
+        "Microbial seed-coatings for rapid early-stage emergence",
+        "Region-specific genetics tested across 45+ microclimates",
+        "Non-GMO & certified organic seed lines available"
+      ],
+      "metrics": [
+        { "label": "Yield Uplift", "value": "+28%" },
+        { "label": "Water Efficiency", "value": "+32%" },
+        { "label": "Germination Rate", "value": "98.4%" }
+      ]
+    },
+    {
+      "slug": "crop-protection",
+      "href": "/solutions",
+      "title": "CROP PROTECTION",
+      "shortDesc": "Targeted biological defense and AI-guided early blight detection to safeguard every acre.",
+      "image": "/images/crop-protection.jpg",
+      "badge": "Bio-Safe IPM",
+      "highlights": [
+        "Botanical & microbial bio-pesticides safe for pollinators",
+        "Early fungal & pest outbreak alerts via leaf-level vision",
+        "Integrated Pest Management (IPM) seasonal protocols",
+        "Zero chemical residue at harvest for export compliance"
+      ],
+      "metrics": [
+        { "label": "Crop Loss Reduction", "value": "82%" },
+        { "label": "Pollinator Safety", "value": "100%" },
+        { "label": "Spray Precision", "value": "96%" }
+      ]
+    },
+    {
+      "slug": "agri-innovation",
+      "href": "/solutions",
+      "title": "AGRI INNOVATION",
+      "shortDesc": "Autonomous spray drones, LoRaWAN soil telemetry, and satellite NDVI analytics in one platform.",
+      "image": "/images/agri-drone.jpg",
+      "badge": "AI Powered",
+      "highlights": [
+        "Multispectral drone scouting with 2cm/pixel resolution",
+        "Real-time evapotranspiration & root-zone moisture telemetry",
+        "Variable-rate prescription maps exported to any tractor",
+        "24/7 AI agronomy copilot for disease & irrigation alerts"
+      ],
+      "metrics": [
+        { "label": "Scouting Speed", "value": "15x" },
+        { "label": "Input Waste Cut", "value": "35%" },
+        { "label": "ROI Payback", "value": "1 Season" }
+      ]
+    },
+    {
+      "slug": "agriculture-consultancy",
+      "href": "/solutions",
+      "title": "AGRICULTURE CONSULTANCY",
+      "shortDesc": "One-on-one field advisory covering crop selection, seasonal planning, and certified organic transitions.",
+      "image": "/images/agriculture-consultancy.jpg",
+      "badge": "Expert Advisory",
+      "highlights": [
+        "Expert Consultation",
+        "Crop Selection",
+        "Farming Guidance",
+        "Organic Farming Advice"
+      ],
+      "metrics": [
+        { "label": "Farm Margin Uplift", "value": "+31%" },
+        { "label": "Advisory Regions", "value": "18+" },
+        { "label": "Field Agronomists", "value": "120+" }
+      ]
+    }
+  ],
+  "servicesPage": {
+    "pageTitle": "OUR SERVICES",
+    "eyebrow": "Field-to-Market Execution",
+    "heading": "PRECISION AGRONOMY SERVICES",
+    "subheading": "Six integrated service lines combining soil science, autonomous mechanization, automated irrigation, and direct enterprise market access.",
+    "cardCtaLabel": "Request This Service",
+    "process": {
+      "eyebrow": "Our Process",
+      "title": "HOW WE DELIVER MEASURABLE RESULTS",
+      "description": "A structured four-stage engagement built to de-risk your season from pre-sowing soil diagnostics to harvest offtake.",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Soil & Field Audit",
+          "desc": "Grid soil spectroscopy, water-table mapping, and historical yield baseline assessment."
+        },
+        {
+          "step": "02",
+          "title": "Custom Blueprint",
+          "desc": "Crop rotation, variable-rate NPK calendar, and drip irrigation automation plan."
+        },
+        {
+          "step": "03",
+          "title": "Precision Execution",
+          "desc": "Deployment of LoRaWAN probes, RTK-guided machinery, and autonomous drone scouting."
+        },
+        {
+          "step": "04",
+          "title": "Harvest & Offtake",
+          "desc": "Cold-chain quality grading, digital traceability, and direct B2B buyer contracts."
+        }
+      ]
+    }
+  },
+  "services": [
+    {
+      "slug": "nutrient-management",
+      "href": "/services",
+      "title": "NUTRIENT MANAGEMENT",
+      "shortDesc": "Balanced, lab-verified crop nutrition for stronger root systems and healthier growth.",
+      "icon": "leaf",
+      "details": "Our agronomists combine grid-based soil spectroscopy with real-time plant tissue analysis to craft exact nutrient schedules—eliminating over-application while maximizing uptake during critical vegetative and flowering stages.",
+      "deliverables": ["Grid Soil NPK & Micronutrient Mapping", "Custom Foliar & Fertigation Calendars", "Carbon-to-Nitrogen Ratio Balancing"]
+    },
+    {
+      "slug": "crop-planning",
+      "href": "/services",
+      "title": "CROP PLANNING SOLUTIONS",
+      "shortDesc": "Data-driven crop rotation, climate modeling, and seasonal planning for higher profitability.",
+      "icon": "calendar",
+      "details": "Using 10-year historical weather patterns, soil moisture reserves, and commodity demand forecasts, we design multi-season crop rotations that break pest cycles and maximize net margin per hectare.",
+      "deliverables": ["Multi-Season Rotation Blueprints", "GDD (Growing Degree Days) Forecasts", "Intercropping & Cover-Crop Pairing"]
+    },
+    {
+      "slug": "farm-mechanization",
+      "href": "/services",
+      "title": "FARM MECHANIZATION",
+      "shortDesc": "Precision planters, autonomous tractors, and smart harvesters for faster field operations.",
+      "icon": "tractor",
+      "details": "We equip farms with RTK-guided autonomous implements, variable-depth seeders, and low-compaction harvesters—available via flexible fleet-as-a-service or direct integration.",
+      "deliverables": ["RTK-GPS Auto-Steer Retrofits", "Variable-Rate Seeding & Spraying", "Preventative Fleet Telemetry"]
+    },
+    {
+      "slug": "irrigation-water",
+      "href": "/services",
+      "title": "IRRIGATION & WATER MANAGEMENT",
+      "shortDesc": "Automated drip & micro-sprinkler systems driven by root-zone moisture sensors.",
+      "icon": "droplet",
+      "details": "Stop guessing when to irrigate. Our solar-powered moisture probes trigger automated drip valves only when root-zone tension reaches crop-specific thresholds, saving millions of liters per season.",
+      "deliverables": ["Automated Subsurface Drip Design", "Solar Valve & Pump Telemetry", "Evapotranspiration-Based Scheduling"]
+    },
+    {
+      "slug": "post-harvest",
+      "href": "/services",
+      "title": "POST-HARVEST & MARKET ACCESS",
+      "shortDesc": "Smart cold-chain storage, AI optical grading, and direct-to-enterprise buyer connections.",
+      "icon": "layers",
+      "details": "Up to 30% of harvest value is lost after picking. AgriVanta connects growers to solar cold-storage hubs, automated quality grading, and verified B2B food-processor contracts.",
+      "deliverables": ["IoT-Monitored Cold Chain Hubs", "Traceability & Digital Harvest Passports", "Direct B2B Offtake Agreements"]
+    },
+    {
+      "slug": "precision-farming",
+      "href": "/services",
+      "title": "AGRI-TECH & PRECISION FARMING",
+      "shortDesc": "Satellite NDVI, drone thermal imaging, and unified farm OS for confident daily decisions.",
+      "icon": "cpu",
+      "details": "Unify every sensor, tractor, weather station, and satellite pass inside the AgriVanta Farm OS. Spot nitrogen deficiencies or irrigation leaks days before they become visible to the naked eye.",
+      "deliverables": ["48-Hour Satellite NDVI Updates", "Drone Multispectral Prescription Maps", "Mobile Offline-First Field App"]
+    }
+  ],
+  "products": [
+    {
+      "slug": "smart-sensors",
+      "href": "/products",
+      "name": "TerraProbe X4 Soil & Weather Node",
+      "category": "IoT Hardware",
+      "price": "$349 / node",
+      "image": "/images/smart-irrigation.jpg",
+      "summary": "Solar-powered 4-depth soil moisture, EC, pH, and NPK sensor with 10km LoRaWAN range.",
+      "specs": ["4-Depth Moisture & Temp (10–80cm)", "Real-time NPK & Salinity (EC)", "5-Year LiFePO4 Solar Battery", "IP68 Submersible Titanium Housing"]
+    },
+    {
+      "slug": "agri-drones",
+      "href": "/products",
+      "name": "AeroPulse V8 Autonomous Spray Drone",
+      "category": "Robotics & Drones",
+      "price": "$8,900 / unit",
+      "image": "/images/agri-drone.jpg",
+      "summary": "40L payload precision spraying & multispectral mapping drone covering 45 acres per hour.",
+      "specs": ["40L Smart Tank + Centrifugal Nozzles", "Terrain-Following Millimeter Radar", "15-Minute Dual-Battery Hot Swap", "RTK Centimeter-Level Flight Path"]
+    },
+    {
+      "slug": "bio-fertilizers",
+      "href": "/products",
+      "name": "MicroBloom™ Nitrogen & Mycorrhiza Complex",
+      "category": "Biological Inputs",
+      "price": "$68 / acre pack",
+      "image": "/images/seeds-planting.jpg",
+      "summary": "Concentrated consortium of endophytic nitrogen-fixers and phosphorus-solubilizing microbes.",
+      "specs": ["10⁹ CFU/mL Viable Microbial Count", "Compatible with Drip & Foliar Sprayers", "24-Month Ambient Shelf Stability", "OMRI Listed for Organic Production"]
+    }
+  ],
+  "insights": [
+    {
+      "slug": "digital-tools-smarter-farming",
+      "href": "/insights",
+      "date": "DECEMBER 12, 2026",
+      "category": "Precision Tech",
+      "title": "DIGITAL TOOLS FOR SMARTER FARMING",
+      "excerpt": "How AI-driven satellite telemetry, LoRaWAN soil probes, and mobile agronomy dashboards are cutting input costs by 32%.",
+      "image": "/images/farmer-tablet.jpg",
+      "readTime": "5 min read",
+      "author": "Dr. Elena Vance, Chief Agronomist"
+    },
+    {
+      "slug": "efficient-irrigation-better-yields",
+      "href": "/insights",
+      "date": "DECEMBER 04, 2026",
+      "category": "Water Tech",
+      "title": "EFFICIENT IRRIGATION FOR BETTER YIELDS",
+      "excerpt": "Automated root-zone fertigation and solar drip networks that deliver 40% water savings without sacrificing grain fill.",
+      "image": "/images/smart-irrigation.jpg",
+      "readTime": "6 min read",
+      "author": "Marcus Chen, Hydro-Systems Lead"
+    },
+    {
+      "slug": "natural-ways-boost-crop-quality",
+      "href": "/blog",
+      "date": "NOVEMBER 22, 2026",
+      "category": "Regenerative Ag",
+      "title": "NATURAL WAYS TO BOOST CROP QUALITY",
+      "excerpt": "Rebuilding soil microbiome diversity with cover crops, humic complexes, and targeted bio-stimulants for nutrient-dense harvests.",
+      "image": "/images/fresh-produce.jpg",
+      "readTime": "4 min read",
+      "author": "Priya Nair, Soil Microbiologist"
+    },
+    {
+      "slug": "autonomous-drones-early-blight-detection",
+      "href": "/blog",
+      "date": "NOVEMBER 14, 2026",
+      "category": "Field Robotics",
+      "title": "AUTONOMOUS DRONES FOR EARLY BLIGHT DETECTION",
+      "excerpt": "How multispectral aerial scouting spots fungal stress 6 days before visual symptoms, cutting crop loss by over 80%.",
+      "image": "/images/agri-drone.jpg",
+      "readTime": "5 min read",
+      "author": "Arjun Mehta, Head of Autonomous Robotics"
+    },
+    {
+      "slug": "microbial-seed-coatings-drought-resilience",
+      "href": "/blog",
+      "date": "NOVEMBER 03, 2026",
+      "category": "Seed Genetics",
+      "title": "MICROBIAL SEED COATINGS FOR DROUGHT RESILIENCE",
+      "excerpt": "Accelerating early root architecture and water-use efficiency across dryland wheat and soybean rotations.",
+      "image": "/images/seeds-planting.jpg",
+      "readTime": "6 min read",
+      "author": "Dr. Elena Vance, Chief Agronomist"
+    },
+    {
+      "slug": "rtk-auto-steer-zero-overlap-planting",
+      "href": "/blog",
+      "date": "OCTOBER 24, 2026",
+      "category": "Mechanization",
+      "title": "RTK AUTO-STEER & ZERO-OVERLAP PLANTING",
+      "excerpt": "Eliminating fuel waste, seed double-ups, and soil compaction with centimeter-accurate autonomous tractor retrofits.",
+      "image": "/images/tractor-field.jpg",
+      "readTime": "4 min read",
+      "author": "David Lindholm, Farm Mechanization"
+    },
+    {
+      "slug": "soil-carbon-sequestration-cover-crops",
+      "href": "/blog",
+      "date": "OCTOBER 15, 2026",
+      "category": "Sustainability",
+      "title": "SOIL CARBON CREDITS WITH COVER CROPS",
+      "excerpt": "How multi-species cover cropping and verified MRV telemetry unlock new carbon revenue streams for commercial farms.",
+      "image": "/images/crop-protection.jpg",
+      "readTime": "5 min read",
+      "author": "Priya Nair, Soil Microbiologist"
+    },
+    {
+      "slug": "cold-chain-telemetry-post-harvest-value",
+      "href": "/blog",
+      "date": "OCTOBER 06, 2026",
+      "category": "Post-Harvest",
+      "title": "COLD-CHAIN TELEMETRY & ZERO SPOILAGE",
+      "excerpt": "Solar-powered cold storage hubs and optical quality grading preserving peak harvest value from farmgate to buyer.",
+      "image": "/images/abundant-harvest.jpg",
+      "readTime": "5 min read",
+      "author": "Rajeshwari Deshmukh, Advisory"
+    },
+    {
+      "slug": "variable-rate-npk-fertigation-guide",
+      "href": "/blog",
+      "date": "SEPTEMBER 28, 2026",
+      "category": "Nutrient Tech",
+      "title": "VARIABLE-RATE NPK & FOLIAR SCHEDULING",
+      "excerpt": "Matching root-zone nutrient delivery to real-time crop growth stages for 35% lower synthetic fertilizer waste.",
+      "image": "/images/agriculture-consultancy.jpg",
+      "readTime": "6 min read",
+      "author": "Marcus Chen, Hydro-Systems Lead"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "AgriVanta's soil moisture telemetry and variable-rate nitrogen prescriptions cut our synthetic urea use by 36% while delivering our highest corn yield in 12 years.",
+      "name": "Rajesh Patel",
+      "role": "Greenridge Valley Farms • 1,400 Acres",
+      "crop": "Corn & Soybeans",
+      "image": "/images/farmer-tablet.jpg"
+    },
+    {
+      "quote": "Automated subsurface drip valves triggered by root-zone sensors saved 42% irrigation water across our orchards without compromising fruit size or brix levels.",
+      "name": "Elena Morales",
+      "role": "Suncrest Orchards • 620 Acres",
+      "crop": "Citrus & Almonds",
+      "image": "/images/fresh-produce.jpg"
+    },
+    {
+      "quote": "Early multispectral drone scouting caught fungal stress 6 days before it was visible to the eye, saving over 85% of our seasonal wheat crop from blight loss.",
+      "name": "Vikram Singh",
+      "role": "Veridian Agro Co-op • 2,800 Acres",
+      "crop": "Wheat & Basmati",
+      "image": "/images/abundant-harvest.jpg"
+    },
+    {
+      "quote": "Switching to MicroBloom microbials and AgriVanta's foliar schedule boosted our greenhouse organic matter by 1.9% and improved export-grade packout rates.",
+      "name": "Meera Kulkarni",
+      "role": "Sahyadri Fresh Farms • 380 Acres",
+      "crop": "Horticulture",
+      "image": "/images/seeds-planting.jpg"
+    },
+    {
+      "quote": "With RTK auto-steer retrofits and unified Farm OS telemetry, our planting overlap dropped to near zero—saving fuel, seed, and 18 hours of labor every week.",
+      "name": "David Lindholm",
+      "role": "Prairie Ridge Estates • 3,200 Acres",
+      "crop": "Canola & Barley",
+      "image": "/images/tractor-field.jpg"
+    }
+  ],
+  "faqs": [
+    {
+      "category": "Hardware & Drones",
+      "q": "Do TerraProbe X4 soil sensors require Wi-Fi in remote fields?",
+      "a": "No. TerraProbe X4 uses long-range LoRaWAN telemetry (up to 10 km line-of-sight) to a single solar gateway, making it ideal for remote acreage with weak cellular coverage."
+    },
+    {
+      "category": "Support & ROI",
+      "q": "How quickly can I see ROI after adopting AgriVanta solutions?",
+      "a": "Most growers recover hardware and input costs within 1 growing season through 30–40% savings on water, fuel, and synthetic fertilizers, alongside higher-grade harvests."
+    },
+    {
+      "category": "Agronomy & Inputs",
+      "q": "Are MicroBloom bio-fertilizers compatible with drip irrigation?",
+      "a": "Yes. MicroBloom is micronized for 100% solubility and passes cleanly through standard drip emitters and boom sprayers without clogging."
+    },
+    {
+      "category": "Support & ROI",
+      "q": "Does AgriVanta provide on-site agronomy onboarding?",
+      "a": "Every farm package includes regional agronomist onboarding, soil baseline mapping, and 24/7 Farm OS support."
+    },
+    {
+      "category": "Hardware & Drones",
+      "q": "How many acres can the AeroPulse V8 spray drone cover per hour?",
+      "a": "With its 40L smart tank and rapid 15-minute dual-battery hot swap, AeroPulse V8 covers up to 45 acres per hour with centimeter-level RTK terrain following."
+    },
+    {
+      "category": "Agronomy & Inputs",
+      "q": "Are AgriVanta biological crop protection formulas safe for pollinators?",
+      "a": "Yes. All our botanical and microbial IPM solutions are 100% pollinator-safe and leave zero chemical residue at harvest for export compliance."
+    },
+    {
+      "category": "Hardware & Drones",
+      "q": "Can AgriVanta variable-rate maps export to my existing tractor?",
+      "a": "Yes. Prescription maps from our satellite NDVI and drone multispectral scans export in standard ISOXML and Shapefile formats compatible with major tractor displays."
+    },
+    {
+      "category": "Support & ROI",
+      "q": "Do you support smallholder cooperatives as well as large farms?",
+      "a": "Yes. We offer flexible fleet-as-a-service drone spraying, shared LoRaWAN gateways for co-ops, and tailored advisory plans for farms from 10 acres to 10,000+ acres."
+    }
+  ],
+  "caseStudies": [
+    {
+      "farm": "Greenridge Valley Farms",
+      "location": "Iowa, USA • 1,400 Acres",
+      "crop": "Corn & Soybean Rotation",
+      "metric": "+29% Net Yield",
+      "summary": "Deployed TerraProbe X4 soil nodes and variable-rate nitrogen prescriptions, cutting synthetic urea by 36% while achieving record bushel counts.",
+      "image": "/images/abundant-harvest.jpg"
+    },
+    {
+      "farm": "Suncrest Orchards",
+      "location": "Central Valley, CA • 620 Acres",
+      "crop": "Almonds & Citrus",
+      "metric": "42% Water Saved",
+      "summary": "Automated subsurface drip irrigation triggered by root-zone tension sensors eliminated midday evaporation losses.",
+      "image": "/images/smart-irrigation.jpg"
+    },
+    {
+      "farm": "Veridian Agro Co-op",
+      "location": "Punjab, India • 2,800 Acres",
+      "crop": "Wheat & Basmati Rice",
+      "metric": "85% Less Blight Loss",
+      "summary": "AeroPulse V8 multispectral drone scouting detected early fungal stress 6 days before visual symptoms appeared.",
+      "image": "/images/agri-drone.jpg"
+    }
+  ],
+  "sustainability": {
+    "pageTitle": "SUSTAINABILITY",
+    "stats": [
+      { "value": "1.8B+ L", "label": "Irrigation Water Conserved Annually" },
+      { "value": "142k Tons", "label": "CO₂e Sequestered in Living Soils" },
+      { "value": "-38%", "label": "Synthetic Nitrogen Runoff Reduction" }
+    ],
+    "commitmentsTitle": "Our 2030 Regenerative Commitments",
+    "commitments": [
+      "100% pollinator-safe biological crop protection formulas",
+      "Solar-powered LoRaWAN sensor nodes with zero grid draw",
+      "Verified MRV (Measurement, Reporting & Verification) for carbon credits",
+      "Open agronomy training for smallholder farming cooperatives"
+    ]
+  },
+  "resourcesPage": {
+    "pageTitle": "RESOURCES HUB",
+    "eyebrow": "Interactive Estimator",
+    "title": "ESTIMATE YOUR SEASONAL SAVINGS",
+    "description": "Adjust your cultivated acreage below to see projected annual water conservation and fertilizer input cost savings using AgriVanta telemetry.",
+    "cards": [
+      { "title": "Field Gallery", "href": "/resources/gallery", "desc": "Explore drones, irrigation, and harvests in action." },
+      { "title": "Sustainability & Carbon", "href": "/resources/sustainability", "desc": "How regenerative practices sequester soil carbon and cut runoff." },
+      { "title": "Our Blog", "href": "/blog", "desc": "Weekly agronomy briefs and field trial publications." },
+      { "title": "Frequently Asked Questions", "href": "/resources/faq", "desc": "Answers on installation, connectivity, and support." }
+    ]
+  },
+  "careersPage": {
+    "pageTitle": "CAREERS",
+    "heading": "Open Positions",
+    "applyLabel": "Apply Now",
+    "roles": [
+      { "title": "Senior Field Agronomist", "dept": "Agronomy", "location": "Des Moines, IA / Hybrid" },
+      { "title": "Embedded IoT Firmware Engineer (LoRaWAN)", "dept": "Hardware", "location": "Remote" },
+      { "title": "Computer Vision Engineer — Crop Disease AI", "dept": "AI & Robotics", "location": "San Francisco / Remote" },
+      { "title": "Autonomous Drone Flight Operations Lead", "dept": "Field Robotics", "location": "Fresno, CA" }
+    ]
+  },
+  "contactPage": {
+    "pageTitle": "CONTACT US",
+    "heading": "Regional Support Desk",
+    "description": "Whether you manage 50 acres or a 10,000-acre cooperative, our team responds within 24 hours.",
+    "successTitle": "Consultation Request Received!",
+    "successDescription": "A certified AgriVanta agronomist will contact you within one business day.",
+    "interests": [
+      "IoT Soil Sensors & Telemetry",
+      "Autonomous Agri-Drones",
+      "Quality Seeds & Bio-Inputs",
+      "Automated Drip Irrigation"
+    ]
+  },
+  "getInTouchPage": {
+    "pageTitle": "GET IN TOUCH",
+    "eyebrow": "Book a Demo or Farm Audit",
+    "heading": "START YOUR PRECISION FARMING JOURNEY",
+    "description": "Tell us about your acreage, crop mix, and goals. Our field engineers and agronomists will prepare a tailored deployment & ROI plan.",
+    "benefits": [
+      "Complimentary satellite NDVI & soil baseline review",
+      "Custom hardware + biological input ROI estimate",
+      "On-site demo scheduling for drones & sensors",
+      "Dedicated regional agronomist assignment"
+    ],
+    "consultationTypes": [
+      "Free Farm Audit",
+      "Autonomous Drone Demo",
+      "IoT Soil Sensor Quote",
+      "Agronomy Consultancy",
+      "Enterprise Co-op Partnership"
+    ],
+    "successTitle": "Your Demo & Audit Request is Confirmed!",
+    "successDescription": "An AgriVanta precision specialist will reach out within 12 business hours to confirm your slot."
+  },
+  "blogPage": {
+    "pageTitle": "OUR BLOG",
+    "eyebrow": "AgriVanta Journal",
+    "heading": "AGRONOMY & AGRITECH INSIGHTS",
+    "description": "Practical guides, seasonal irrigation playbooks, and soil science breakthroughs from our agronomy and robotics teams."
+  },
+  "teamPage": {
+    "pageTitle": "OUR TEAM",
+    "eyebrow": "Leadership & Specialists",
+    "heading": "MEET THE MINDS BEHIND AGRIVANTA",
+    "description": "A multidisciplinary team of soil scientists, embedded IoT engineers, drone roboticists, and field agronomists committed to grower success.",
+    "members": [
+      {
+        "name": "Dr. Elena Vance",
+        "role": "Chief Agronomist & Co-Founder",
+        "department": "Soil Science & Genetics",
+        "bio": "18+ years leading multi-climate seed trials, microbial seed coatings, and regenerative NPK optimization programs.",
+        "image": "/images/farmer-tablet.jpg"
+      },
+      {
+        "name": "Marcus Chen",
+        "role": "VP of Hydro-Systems & IoT",
+        "department": "Precision Irrigation",
+        "bio": "Architected the TerraProbe X4 LoRaWAN telemetry network and solar-powered automated subsurface drip controllers.",
+        "image": "/images/smart-irrigation.jpg"
+      },
+      {
+        "name": "Priya Nair",
+        "role": "Lead Soil Microbiologist",
+        "department": "Biological Inputs",
+        "bio": "Pioneered MicroBloom nitrogen-fixing and mycorrhizal formulations trusted across 10,000+ commercial farms.",
+        "image": "/images/seeds-planting.jpg"
+      },
+      {
+        "name": "Arjun Mehta",
+        "role": "Head of Autonomous Robotics",
+        "department": "Drones & AI Vision",
+        "bio": "Leads AeroPulse V8 multispectral drone fleet engineering and real-time leaf-level blight detection models.",
+        "image": "/images/agri-drone.jpg"
+      },
+      {
+        "name": "Rajeshwari Deshmukh",
+        "role": "Director of Farmer Advisory",
+        "department": "Field Consultancy",
+        "bio": "Oversees 120+ regional field agronomists guiding crop selection, organic transitions, and B2B market offtake.",
+        "image": "/images/agriculture-consultancy.jpg"
+      },
+      {
+        "name": "David Lindholm",
+        "role": "Head of Farm Mechanization",
+        "department": "RTK & Smart Fleet",
+        "bio": "Specializes in RTK-GPS auto-steer retrofits, variable-rate seeding, and zero-compaction harvesting fleets.",
+        "image": "/images/tractor-field.jpg"
+      }
+    ]
+  },
+  "galleryPage": {
+    "pageTitle": "GALLERY",
+    "eyebrow": "Field Showcase",
+    "heading": "PRECISION AGRICULTURE IN ACTION",
+    "description": "Explore our autonomous drone deployments, automated irrigation networks, living-soil trials, and bountiful partner harvests.",
+    "items": [
+      { "title": "Seedling Emergence Trial", "category": "Genetics", "image": "/images/hero-sprout.jpg" },
+      { "title": "Autonomous Spray Drone", "category": "Robotics", "image": "/images/agri-drone.jpg" },
+      { "title": "RTK Precision Tractor", "category": "Mechanization", "image": "/images/tractor-field.jpg" },
+      { "title": "Automated Drip & Sprinkler", "category": "Irrigation", "image": "/images/smart-irrigation.jpg" },
+      { "title": "Organic Seed Planting", "category": "Genetics", "image": "/images/seeds-planting.jpg" },
+      { "title": "Dew-Fresh Crop Protection", "category": "Crop Health", "image": "/images/crop-protection.jpg" },
+      { "title": "Tablet Field Telemetry", "category": "Robotics", "image": "/images/farmer-tablet.jpg" },
+      { "title": "Golden Grain Harvest", "category": "Harvest", "image": "/images/abundant-harvest.jpg" },
+      { "title": "Agronomist Field Visit", "category": "Advisory", "image": "/images/agriculture-consultancy.jpg" }
+    ]
+  },
+  "whyChooseUsPage": {
+    "impactStats": [
+      { "value": "+28%", "label": "Average Yield Uplift" },
+      { "value": "40%", "label": "Irrigation Water Saved" },
+      { "value": "35%", "label": "Lower Synthetic Inputs" },
+      { "value": "1 Season", "label": "Typical ROI Payback" }
+    ],
+    "comparison": {
+      "eyebrow": "The AgriVanta Difference",
+      "title": "PRECISION AGRONOMY VS. TRADITIONAL FARMING",
+      "rows": [
+        {
+          "aspect": "Irrigation Scheduling",
+          "traditional": "Fixed calendar watering with high evaporation & runoff loss",
+          "agrivanta": "Root-zone tension sensors trigger automated drip valves on demand"
+        },
+        {
+          "aspect": "Nutrient Application",
+          "traditional": "Uniform blanket spreading leading to leaching & wasted urea",
+          "agrivanta": "Grid soil spectroscopy & variable-rate NPK prescriptions"
+        },
+        {
+          "aspect": "Pest & Blight Defense",
+          "traditional": "Reactive chemical spraying after visible crop damage occurs",
+          "agrivanta": "Multispectral drone alerts 6 days early + pollinator-safe bio-IPM"
+        },
+        {
+          "aspect": "Harvest & Market Access",
+          "traditional": "Post-harvest spoilage and fragmented middleman pricing",
+          "agrivanta": "IoT cold-chain storage, optical grading & direct B2B buyer contracts"
+        }
+      ]
+    }
+  },
+  "missionVisionPage": {
+    "coreValues": {
+      "eyebrow": "What Guides Us",
+      "title": "OUR CORE VALUES",
+      "description": "Every sensor we engineer, seed we coat, and farm we advise is anchored in four non-negotiable principles.",
+      "items": [
+        {
+          "title": "Soil-First Science",
+          "desc": "Living soil is the foundation of farm wealth. We prioritize microbial biodiversity and organic carbon in every protocol.",
+          "icon": "sprout"
+        },
+        {
+          "title": "Zero-Guesswork Tech",
+          "desc": "Complex telemetry made effortless—offline-capable mobile dashboards and rugged solar hardware built for real fields.",
+          "icon": "cpu"
+        },
+        {
+          "title": "Measurable ROI",
+          "desc": "Sustainability must pay. Every deployment is tracked against net profit per acre, water saved, and yield grade.",
+          "icon": "trending"
+        },
+        {
+          "title": "Partner Accountability",
+          "desc": "We don't just ship boxes—our regional agronomists stand beside growers from pre-sowing to harvest offtake.",
+          "icon": "users"
+        }
+      ]
+    }
+  }
+}

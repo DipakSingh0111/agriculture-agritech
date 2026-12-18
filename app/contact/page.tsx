@@ -1,9 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
-import { PageHero } from "@/components/PageHero";
-import { SITE_BRAND } from "@/lib/site-data";
-import { ArrowRightIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/Icons";
+import { PageHero } from "@/components/layout/PageHero";
+import { CONTACT_CONTENT, SITE_BRAND } from "@/lib/site-data";
+import { ArrowRightIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/ui/Icons";
+import { Reveal } from "@/components/ui/Motion";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -16,18 +17,18 @@ export default function ContactPage() {
   return (
     <div>
       <PageHero
-        title="CONTACT US"
+        title={CONTACT_CONTENT.pageTitle}
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Contact" }]}
       />
 
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
-          <div className="lg:col-span-5 space-y-6">
+          <Reveal direction="left" className="lg:col-span-5 space-y-6">
             <h2 className="font-display font-bold text-3xl uppercase text-[#0B3B2E]">
-              Regional Support Desk
+              {CONTACT_CONTENT.heading}
             </h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Whether you manage 50 acres or a 10,000-acre cooperative, our team responds within 24 hours.
+              {CONTACT_CONTENT.description}
             </p>
             <div className="space-y-4 pt-2">
               <div className="flex items-center gap-3 text-sm text-slate-700">
@@ -49,17 +50,17 @@ export default function ContactPage() {
                 <span>{SITE_BRAND.address}</span>
               </div>
             </div>
-          </div>
+          </Reveal>
 
-          <div className="lg:col-span-7">
+          <Reveal direction="right" delay={100} className="lg:col-span-7">
             <div className="rounded-3xl bg-[#F7F9F5] border border-emerald-950/10 p-8 sm:p-10">
               {submitted ? (
                 <div className="text-center py-12 space-y-3">
                   <h3 className="font-display font-bold text-2xl text-[#0B3B2E]">
-                    Consultation Request Received!
+                    {CONTACT_CONTENT.successTitle}
                   </h3>
                   <p className="text-sm text-slate-600">
-                    A certified TerraPulse agronomist will contact you within one business day.
+                    {CONTACT_CONTENT.successDescription}
                   </p>
                 </div>
               ) : (
@@ -104,10 +105,9 @@ export default function ContactPage() {
                         Area of Interest
                       </label>
                       <select className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none focus:border-[#0B3B2E]">
-                        <option>IoT Soil Sensors &amp; Telemetry</option>
-                        <option>Autonomous Agri-Drones</option>
-                        <option>Quality Seeds &amp; Bio-Inputs</option>
-                        <option>Automated Drip Irrigation</option>
+                        {CONTACT_CONTENT.interests.map((opt) => (
+                          <option key={opt}>{opt}</option>
+                        ))}
                       </select>
                     </div>
                   </div>
@@ -134,7 +134,7 @@ export default function ContactPage() {
                 </form>
               )}
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
     </div>
