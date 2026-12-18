@@ -1,30 +1,22 @@
 import React from "react";
+import type { CtaBannerSectionProps } from "@/types/site";
 import { PillButton } from "@/components/ui/PillButton";
 import { Reveal } from "@/components/ui/Motion";
 
-interface CtaBannerProps {
-  eyebrow: string;
-  title: string;
-  description: string;
-  backgroundImage: string;
-  primaryCtaLabel: string;
-  primaryCtaHref: string;
-  secondaryCtaLabel?: string;
-  secondaryCtaHref?: string;
-}
-
-export function CtaBanner({
-  eyebrow,
-  title,
-  description,
-  backgroundImage,
-  primaryCtaLabel,
-  primaryCtaHref,
-  secondaryCtaLabel,
-  secondaryCtaHref,
-}: CtaBannerProps) {
+export function CtaBanner({ data }: CtaBannerSectionProps) {
+  if (!data) return null;
+  const {
+    eyebrow,
+    title,
+    description,
+    backgroundImage,
+    primaryCtaLabel,
+    primaryCtaHref,
+    secondaryCtaLabel,
+    secondaryCtaHref,
+  } = data;
   return (
-    <section className="py-12 lg:py-14 bg-white">
+    <section className="py-8 lg:py-10 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="relative overflow-hidden rounded-3xl bg-[#0B3B2E] text-white p-8 sm:p-12 lg:p-14 shadow-2xl">

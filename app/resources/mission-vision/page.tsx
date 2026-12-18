@@ -1,6 +1,6 @@
 import React from "react";
 import { PageHero } from "@/components/layout/PageHero";
-import { ABOUT_CONTENT } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { GlobeIcon, SproutIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -13,6 +13,8 @@ export const metadata = {
 };
 
 export default function MissionVisionPage() {
+  const ABOUT_CONTENT = sectionsData.AboutUs?.variants?.AgriVantaAboutUs1?.page;
+  if (!ABOUT_CONTENT) return null;
   const { visionMissionHeader, vision, mission } = ABOUT_CONTENT;
 
   const pillars = [

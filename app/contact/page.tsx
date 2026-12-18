@@ -2,12 +2,15 @@
 
 import React, { useState } from "react";
 import { PageHero } from "@/components/layout/PageHero";
-import { CONTACT_CONTENT, SITE_BRAND } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { ArrowRightIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const CONTACT_CONTENT = sectionsData.Contact?.variants?.AgriVantaContact1;
+  const SITE_BRAND = sectionsData.Global?.variants?.AgriVantaGlobal1;
+  if (!CONTACT_CONTENT || !SITE_BRAND) return null;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

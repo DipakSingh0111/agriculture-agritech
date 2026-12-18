@@ -1,18 +1,10 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { TESTIMONIALS_DATA } from "@/lib/site-data";
+import type { TestimonialItem } from "@/types/site";
 import { ChevronLeftIcon, ChevronRightIcon, StarIcon } from "@/components/ui/Icons";
 
-export interface TestimonialItem {
-  quote: string;
-  name: string;
-  role: string;
-  crop: string;
-  image: string;
-}
-
-export function TestimonialsSlider() {
+export function TestimonialsSlider({ items }: { items: TestimonialItem[] }) {
   const [index, setIndex] = useState(0);
   const [visibleCount, setVisibleCount] = useState(3);
   const [paused, setPaused] = useState(false);
@@ -32,7 +24,7 @@ export function TestimonialsSlider() {
     return () => window.removeEventListener("resize", updateVisible);
   }, []);
 
-  const maxIndex = Math.max(0, TESTIMONIALS_DATA.length - visibleCount);
+  const maxIndex = Math.max(0, items.length - visibleCount);
 
   useEffect(() => {
     if (index > maxIndex) {
@@ -62,7 +54,6 @@ export function TestimonialsSlider() {
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      {/* Viewport */}
       <div className="overflow-hidden">
         <div
           className="flex transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"
@@ -70,7 +61,7 @@ export function TestimonialsSlider() {
             transform: `translateX(-${(index * 100) / visibleCount}%)`,
           }}
         >
-          {TESTIMONIALS_DATA.map((t) => (
+          {items.map((t) => (
             <div
               key={t.name}
               style={{ flex: `0 0 ${100 / visibleCount}%` }}
@@ -112,7 +103,6 @@ export function TestimonialsSlider() {
         </div>
       </div>
 
-      {/* Controls: Dots + Prev/Next */}
       <div className="mt-7 flex items-center justify-between">
         <div className="flex items-center gap-2">
           {Array.from({ length: maxIndex + 1 }).map((_, dotIdx) => (

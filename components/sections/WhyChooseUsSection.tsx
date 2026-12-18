@@ -1,33 +1,15 @@
 import React from "react";
+import type { WhyChooseUsSectionProps } from "@/types/site";
 import { FeatureCard } from "@/components/ui/FeatureCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Motion";
 
-export interface WhyChooseItem {
-  title: string;
-  desc: string;
-  icon: string;
-}
-
-interface WhyChooseUsSectionProps {
-  eyebrow: string;
-  title: string;
-  description: string;
-  image: string;
-  imageAlt: string;
-  items: WhyChooseItem[];
-  theme?: "light" | "dark";
-}
-
 export function WhyChooseUsSection({
-  eyebrow,
-  title,
-  description,
-  image,
-  imageAlt,
-  items,
+  data,
   theme = "light",
 }: WhyChooseUsSectionProps) {
+  if (!data) return null;
+  const { eyebrow, title, description, image, imageAlt, items } = data;
   const isDark = theme === "dark";
 
   return (

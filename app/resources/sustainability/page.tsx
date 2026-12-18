@@ -1,6 +1,6 @@
 import React from "react";
 import { PageHero } from "@/components/layout/PageHero";
-import { SUSTAINABILITY_CONTENT } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { CheckCircleIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 
@@ -10,6 +10,8 @@ export const metadata = {
 };
 
 export default function SustainabilityPage() {
+  const SUSTAINABILITY_CONTENT = sectionsData.Sustainability?.variants?.AgriVantaSustainability1;
+  if (!SUSTAINABILITY_CONTENT) return null;
   return (
     <div>
       <PageHero

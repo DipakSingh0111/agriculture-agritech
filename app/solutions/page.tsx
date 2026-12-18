@@ -1,6 +1,6 @@
 import React from "react";
 import { PageHero } from "@/components/layout/PageHero";
-import { SOLUTIONS_DATA, SOLUTIONS_PAGE_CONTENT } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { CheckCircleIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 import { PillButton } from "@/components/ui/PillButton";
@@ -12,6 +12,9 @@ export const metadata = {
 };
 
 export default function SolutionsPage() {
+  const SOLUTIONS_PAGE_CONTENT = sectionsData.Solutions?.variants?.AgriVantaSolutions1;
+  if (!SOLUTIONS_PAGE_CONTENT) return null;
+  const SOLUTIONS_DATA = SOLUTIONS_PAGE_CONTENT.items;
   return (
     <div>
       <PageHero

@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
-import { INSIGHTS_DATA } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { ArrowRightIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 
@@ -11,6 +11,7 @@ export const metadata = {
 };
 
 export default function InsightsPage() {
+  const INSIGHTS_DATA = sectionsData.BlogNews?.variants?.AgriVantaBlogNews1?.posts ?? [];
   return (
     <div>
       <PageHero

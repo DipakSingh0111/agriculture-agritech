@@ -1,7 +1,7 @@
 import React from "react";
 import { PageHero } from "@/components/layout/PageHero";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
-import { FAQS_DATA } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PillButton } from "@/components/ui/PillButton";
 import { Reveal } from "@/components/ui/Motion";
@@ -13,6 +13,7 @@ export const metadata = {
 };
 
 export default function FaqPage() {
+  const FAQS_DATA = sectionsData.Faqs?.variants?.AgriVantaFaqs1?.items ?? [];
   return (
     <div>
       <PageHero

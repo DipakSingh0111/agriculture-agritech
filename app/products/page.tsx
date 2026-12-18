@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
-import { PRODUCTS_DATA } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { ArrowRightIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 
@@ -11,6 +11,7 @@ export const metadata = {
 };
 
 export default function ProductsPage() {
+  const PRODUCTS_DATA = sectionsData.Products?.variants?.AgriVantaProducts1?.items ?? [];
   return (
     <div>
       <PageHero

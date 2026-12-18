@@ -3,10 +3,10 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { NAV_ITEMS, SITE_BRAND } from "@/lib/site-data";
+import type { NavbarSectionProps } from "@/types/site";
 import { ArrowRightIcon, ChevronDownIcon, MenuIcon, XIcon } from "@/components/ui/Icons";
 
-export function Navbar() {
+export function Navbar({ data }: NavbarSectionProps) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -18,6 +18,9 @@ export function Navbar() {
     onScroll();
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  if (!data) return null;
+  const { brand, navItems } = data;
 
   return (
     <header
@@ -31,15 +34,15 @@ export function Navbar() {
         {/* Brand Logo */}
         <Link href="/" className="flex items-center shrink-0 group">
           <img
-            src={SITE_BRAND.navbarLogo}
-            alt={SITE_BRAND.name}
+            src={brand.navbarLogo}
+            alt={brand.name}
             className="h-16 sm:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
           />
         </Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden lg:flex items-center gap-1.5">
-          {NAV_ITEMS.map((item) => {
+          {navItems.map((item) => {
             const isActive =
               item.href === "/"
                 ? pathname === "/"
@@ -69,7 +72,7 @@ export function Navbar() {
                   </Link>
 
                   {openDropdown === item.label && (
-                    <div className="absolute left-0 top-full pt-2.5 w-72 z-50 animate-scale-in">
+                    <div className="absolute left-0 top-full pt-2.5 w-64 z-50 animate-scale-in">
                       <div className="bg-white rounded-2xl shadow-xl border border-emerald-950/10 p-2">
                         {item.children.map((child) => (
                           <Link
@@ -105,10 +108,10 @@ export function Navbar() {
         {/* Right Actions */}
         <div className="flex items-center gap-3">
           <Link
-            href={SITE_BRAND.ctaHref}
+            href={brand.ctaHref}
             className="hidden sm:inline-flex items-center gap-2.5 bg-[#E08E26] hover:bg-[#C97B18] text-white font-semibold text-sm pl-5 pr-2 py-1.5 rounded-full transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 group"
           >
-            <span>{SITE_BRAND.ctaLabel}</span>
+            <span>{brand.ctaLabel}</span>
             <span className="w-8 h-8 rounded-full bg-[#0B3B2E] text-white flex items-center justify-center transition-transform duration-300 group-hover:translate-x-0.5">
               <ArrowRightIcon className="w-4 h-4" />
             </span>
@@ -128,7 +131,7 @@ export function Navbar() {
       {/* Mobile Menu */}
       {mobileOpen && (
         <div className="lg:hidden border-t border-slate-100 bg-white px-4 py-5 space-y-3 max-h-[80vh] overflow-y-auto">
-          {NAV_ITEMS.map((item) => (
+          {navItems.map((item) => (
             <div key={item.label} className="space-y-1">
               <Link
                 href={item.href}
@@ -155,11 +158,11 @@ export function Navbar() {
           ))}
           <div className="pt-3 border-t border-slate-100">
             <Link
-              href={SITE_BRAND.ctaHref}
+              href={brand.ctaHref}
               onClick={() => setMobileOpen(false)}
               className="flex items-center justify-center gap-2 w-full bg-[#0B3B2E] text-white font-semibold py-3 rounded-full"
             >
-              <span>{SITE_BRAND.ctaLabel}</span>
+              <span>{brand.ctaLabel}</span>
               <ArrowRightIcon className="w-4 h-4" />
             </Link>
           </div>

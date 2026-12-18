@@ -18,11 +18,11 @@ export function Reveal({
 }: RevealProps) {
   const initialOffset =
     direction === "up"
-      ? { y: 28, x: 0 }
+      ? { y: 36, x: 0 }
       : direction === "left"
-      ? { x: -28, y: 0 }
+      ? { x: -36, y: 0 }
       : direction === "right"
-      ? { x: 28, y: 0 }
+      ? { x: 36, y: 0 }
       : { x: 0, y: 0 };
 
   return (
@@ -30,9 +30,37 @@ export function Reveal({
       <motion.div
         initial={{ opacity: 0, ...initialOffset }}
         whileInView={{ opacity: 1, x: 0, y: 0 }}
+        viewport={{ once: true, amount: 0.1 }}
+        transition={{
+          duration: 0.75,
+          delay: delay / 1000,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+        className={className}
+      >
+        {children}
+      </motion.div>
+    </MotionConfig>
+  );
+}
+
+export function MotionScale({
+  children,
+  className = "",
+  delay = 0,
+}: {
+  children: React.ReactNode;
+  className?: string;
+  delay?: number;
+}) {
+  return (
+    <MotionConfig reducedMotion="user">
+      <motion.div
+        initial={{ opacity: 0, scale: 0.94 }}
+        whileInView={{ opacity: 1, scale: 1 }}
         viewport={{ once: true, amount: 0.12 }}
         transition={{
-          duration: 0.65,
+          duration: 0.7,
           delay: delay / 1000,
           ease: [0.22, 1, 0.36, 1],
         }}

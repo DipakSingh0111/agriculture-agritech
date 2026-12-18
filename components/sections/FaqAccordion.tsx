@@ -2,17 +2,11 @@
 
 import React, { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { FAQS_DATA } from "@/lib/site-data";
+import { sectionsData, type FaqItem } from "@/types/site";
 import { ChevronDownIcon } from "@/components/ui/Icons";
 
-export interface FaqItem {
-  category?: string;
-  q: string;
-  a: string;
-}
-
 export function FaqAccordion({
-  items = FAQS_DATA,
+  items = sectionsData.Faqs?.variants?.AgriVantaFaqs1?.items ?? [],
   showCategories = false,
 }: {
   items?: FaqItem[];

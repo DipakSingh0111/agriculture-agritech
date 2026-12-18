@@ -1,11 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
-import {
-  HOME_CONTENT,
-  SERVICES_DATA,
-  SERVICES_PAGE_CONTENT,
-} from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import {
   ArrowRightIcon,
   CalendarIcon,
@@ -44,9 +40,12 @@ function ServiceIcon({ name }: { name: string }) {
 }
 
 export default function ServicesPage() {
+  const servicesVariant = sectionsData.Services?.variants?.AgriVantaServices1;
+  const servicesPage = servicesVariant?.page;
+  const SERVICES_DATA = servicesVariant?.services ?? [];
+  if (!servicesPage) return null;
   const { pageTitle, eyebrow, heading, subheading, cardCtaLabel, process } =
-    SERVICES_PAGE_CONTENT;
-  const { ctaBanner } = HOME_CONTENT;
+    servicesPage;
 
   return (
     <div>
@@ -56,8 +55,8 @@ export default function ServicesPage() {
       />
 
       {/* 1. SERVICES GRID WITH DELIVERABLES */}
-      <section className="py-12 lg:py-16 bg-[#F7F9F5]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <section className="py-8 lg:py-10 bg-[#F7F9F5]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-7">
           <Reveal>
             <SectionHeading
               eyebrow={eyebrow}
@@ -94,7 +93,7 @@ export default function ServicesPage() {
 
                   <div className="mt-6 pt-4 border-t border-slate-100">
                     <Link
-                      href="/contact"
+                      href={service.href}
                       className="inline-flex items-center justify-between w-full text-xs font-bold uppercase tracking-wider text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors"
                     >
                       <span>{cardCtaLabel}</span>
@@ -111,8 +110,8 @@ export default function ServicesPage() {
       </section>
 
       {/* 2. HOW WE DELIVER — 4-STEP PROCESS */}
-      <section className="py-12 lg:py-16 bg-[#114B3B] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <section className="py-8 lg:py-10 bg-[#114B3B] text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-7">
           <Reveal>
             <SectionHeading
               eyebrow={process.eyebrow}
@@ -144,14 +143,7 @@ export default function ServicesPage() {
       </section>
 
       {/* 3. CTA BANNER */}
-      <CtaBanner
-        eyebrow={ctaBanner.eyebrow}
-        title={ctaBanner.title}
-        description={ctaBanner.description}
-        backgroundImage={ctaBanner.backgroundImage}
-        primaryCtaLabel={ctaBanner.primaryCtaLabel}
-        primaryCtaHref={ctaBanner.primaryCtaHref}
-      />
+      <CtaBanner data={sectionsData.CtaBanner?.variants?.AgriVantaCtaBanner1} />
     </div>
   );
 }

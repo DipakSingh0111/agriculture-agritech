@@ -49,21 +49,23 @@ export function BlogGridWithPagination({
             className="group card-smooth bg-white rounded-3xl p-5 border border-emerald-950/10 hover:border-[#E08E26] hover:shadow-xl flex flex-col justify-between h-full animate-fade-in"
           >
             <div>
-              <div className="overflow-hidden rounded-2xl aspect-[16/10] bg-slate-100">
+              <Link href={post.href} className="block overflow-hidden rounded-2xl aspect-[16/10] bg-slate-100">
                 <img
                   src={post.image}
                   alt={post.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />
-              </div>
+              </Link>
               <div className="mt-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#E08E26]">
                 <span>{post.date}</span>
                 <span className="text-slate-300">•</span>
                 <span className="text-slate-500">{post.category}</span>
               </div>
-              <h2 className="mt-2 font-display font-bold text-xl uppercase tracking-tight text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
-                {post.title}
-              </h2>
+              <Link href={post.href}>
+                <h2 className="mt-2 font-display font-bold text-xl uppercase tracking-tight text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
+                  {post.title}
+                </h2>
+              </Link>
               <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
                 {post.excerpt}
               </p>
@@ -72,10 +74,10 @@ export function BlogGridWithPagination({
             <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
               <span className="font-medium text-[#0B3B2E]">{post.author}</span>
               <Link
-                href="/contact"
+                href={post.href}
                 className="inline-flex items-center gap-1 font-bold uppercase tracking-wider text-[#E08E26] hover:text-[#0B3B2E]"
               >
-                {post.readTime} <ArrowRightIcon className="w-3.5 h-3.5" />
+                Read More <ArrowRightIcon className="w-3.5 h-3.5" />
               </Link>
             </div>
           </article>

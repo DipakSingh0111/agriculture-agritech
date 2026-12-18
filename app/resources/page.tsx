@@ -3,12 +3,14 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
-import { RESOURCES_CONTENT } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { ArrowRightIcon } from "@/components/ui/Icons";
 import { Reveal } from "@/components/ui/Motion";
 
 export default function ResourcesPage() {
   const [acres, setAcres] = useState(250);
+  const RESOURCES_CONTENT = sectionsData.Resources?.variants?.AgriVantaResources1;
+  if (!RESOURCES_CONTENT) return null;
   const estimatedWaterSaved = Math.round(acres * 14500);
   const estimatedInputSavings = Math.round(acres * 48);
 

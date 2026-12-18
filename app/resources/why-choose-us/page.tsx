@@ -1,6 +1,6 @@
 import React from "react";
 import { PageHero } from "@/components/layout/PageHero";
-import { ABOUT_CONTENT } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { WhyChooseUsSection } from "@/components/sections/WhyChooseUsSection";
 
 export const metadata = {
@@ -10,7 +10,8 @@ export const metadata = {
 };
 
 export default function WhyChooseUsPage() {
-  const { whyChooseUs } = ABOUT_CONTENT;
+  const whyChooseUs = sectionsData.AboutUs?.variants?.AgriVantaAboutUs1?.page?.whyChooseUs;
+  if (!whyChooseUs) return null;
 
   return (
     <div>
@@ -23,15 +24,7 @@ export default function WhyChooseUsPage() {
         ]}
       />
 
-      <WhyChooseUsSection
-        eyebrow={whyChooseUs.eyebrow}
-        title={whyChooseUs.title}
-        description={whyChooseUs.description}
-        image={whyChooseUs.image}
-        imageAlt={whyChooseUs.imageAlt}
-        items={whyChooseUs.items}
-        theme="light"
-      />
+      <WhyChooseUsSection data={whyChooseUs} theme="light" />
     </div>
   );
 }

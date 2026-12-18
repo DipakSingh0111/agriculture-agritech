@@ -1,6 +1,9 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
-import { PAGE_HERO_CONFIG } from "@/lib/site-data";
+import { motion } from "framer-motion";
+import { sectionsData } from "@/types/site";
 import { ChevronRightIcon, HomeIcon } from "@/components/ui/Icons";
 
 interface PageHeroProps {
@@ -11,19 +14,29 @@ interface PageHeroProps {
   image?: string;
 }
 
-export function PageHero({ title, breadcrumbs }: PageHeroProps) {
+export function PageHero({ title, breadcrumbs, image }: PageHeroProps) {
+  const bannerImage =
+    image ??
+    sectionsData.PageHero?.variants?.AgriVantaPageHero1?.bannerImage ??
+    "/images/hero-sprout.jpg";
   return (
     <section className="relative overflow-hidden bg-[#0B3B2E] text-white h-[260px] sm:h-[300px] flex items-center">
-      <div
-        className="absolute inset-0 bg-cover bg-center opacity-35"
-        style={{ backgroundImage: `url('${PAGE_HERO_CONFIG.bannerImage}')` }}
+      <motion.div
+        initial={{ scale: 1.06, opacity: 0.2 }}
+        animate={{ scale: 1, opacity: 0.35 }}
+        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url('${bannerImage}')` }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-[#07261E]/95 via-[#0B3B2E]/85 to-[#114B3B]/75" />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <nav
+        <motion.nav
           aria-label="Breadcrumb"
-          className="inline-flex flex-wrap items-center gap-1.5 bg-white/10 backdrop-blur-md border border-white/15 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-emerald-100/85 mb-4 animate-fade-up"
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+          className="inline-flex flex-wrap items-center gap-1.5 bg-white/10 backdrop-blur-md border border-white/15 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-emerald-100/85 mb-4"
         >
           {breadcrumbs.map((crumb, idx) => (
             <React.Fragment key={crumb.label}>
@@ -45,11 +58,16 @@ export function PageHero({ title, breadcrumbs }: PageHeroProps) {
               )}
             </React.Fragment>
           ))}
-        </nav>
+        </motion.nav>
 
-        <h1 className="font-display font-bold text-2xl sm:text-4xl lg:text-5xl uppercase tracking-tight leading-tight max-w-3xl truncate animate-fade-up delay-100">
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          className="font-display font-bold text-2xl sm:text-4xl lg:text-5xl uppercase tracking-tight leading-tight max-w-3xl truncate"
+        >
           {title}
-        </h1>
+        </motion.h1>
       </div>
     </section>
   );

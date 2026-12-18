@@ -1,6 +1,6 @@
 import React from "react";
 import { PageHero } from "@/components/layout/PageHero";
-import { GALLERY_PAGE_CONTENT } from "@/lib/site-data";
+import { sectionsData } from "@/types/site";
 import { Reveal } from "@/components/ui/Motion";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GalleryGrid } from "@/components/sections/GalleryGrid";
@@ -12,6 +12,8 @@ export const metadata = {
 };
 
 export default function GalleryPage() {
+  const GALLERY_PAGE_CONTENT = sectionsData.Gallery?.variants?.AgriVantaGallery1;
+  if (!GALLERY_PAGE_CONTENT) return null;
   const { pageTitle, eyebrow, heading, items } = GALLERY_PAGE_CONTENT;
 
   return (
