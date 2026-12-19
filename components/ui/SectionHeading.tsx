@@ -41,7 +41,7 @@ export function SectionHeading({
             </span>
           )}
           <h2
-            className={`mt-2 font-display font-bold text-3xl sm:text-4xl lg:text-5xl uppercase tracking-tight leading-[1.08] max-w-xl ${titleColor}`}
+            className={`mt-2 font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] tracking-tight leading-[1.12] max-w-xl ${titleColor}`}
           >
             {title}
           </h2>
@@ -75,7 +75,7 @@ export function SectionHeading({
         </span>
       )}
       <h2
-        className={`mt-2 font-display font-bold text-3xl sm:text-4xl uppercase tracking-tight leading-[1.08] ${titleColor}`}
+        className={`mt-2 font-display font-bold text-3xl sm:text-4xl tracking-tight leading-[1.12] ${titleColor}`}
       >
         {title}
       </h2>

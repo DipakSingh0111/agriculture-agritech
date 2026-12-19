@@ -55,11 +55,11 @@ export function ServicesSection({ data }: ServicesSectionProps) {
                   href={service.href}
                   className="group card-smooth bg-white rounded-2xl p-6 border border-emerald-950/10 hover:border-[#E08E26] hover:shadow-xl flex items-start gap-4 h-full"
                 >
-                  <div className="w-14 h-14 shrink-0 rounded-xl bg-[#0B3B2E] group-hover:bg-[#E08E26] text-white flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
+                  <div className="w-12 h-12 shrink-0 rounded-xl bg-[#0B3B2E] group-hover:bg-[#E08E26] text-white flex items-center justify-center transition-colors duration-300">
                     <ServiceIcon name={service.icon} />
                   </div>
                   <div>
-                    <h3 className="font-display font-bold text-base uppercase tracking-wide text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
+                    <h3 className="font-display font-bold text-base text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
                       {service.title}
                     </h3>
                     <p className="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">

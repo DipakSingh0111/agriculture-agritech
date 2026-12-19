@@ -30,9 +30,11 @@ export default function AboutPage() {
       />
 
       {/* WHO WE ARE */}
-      <AboutSplitSection
-        data={{ ...aboutData, ctaLabel: undefined, ctaHref: undefined }}
-      />
+      <div className="py-10 lg:py-14 bg-white">
+        <AboutSplitSection
+          data={{ ...aboutData, ctaLabel: undefined, ctaHref: undefined }}
+        />
+      </div>
     </div>
   );
 }

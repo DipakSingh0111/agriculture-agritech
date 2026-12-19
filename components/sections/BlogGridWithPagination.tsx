@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import {
   ArrowRightIcon,
   ChevronLeftIcon,
@@ -42,11 +43,22 @@ export function BlogGridWithPagination({
 
   return (
     <div className="space-y-10">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        {visiblePosts.map((post) => (
-          <article
+      <div
+        key={currentPage}
+        className="grid grid-cols-1 md:grid-cols-3 gap-8"
+      >
+        {visiblePosts.map((post, idx) => (
+          <motion.article
             key={post.slug}
-            className="group card-smooth bg-white rounded-3xl p-5 border border-emerald-950/10 hover:border-[#E08E26] hover:shadow-xl flex flex-col justify-between h-full animate-fade-in"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              duration: 0.45,
+              delay: idx * 0.08,
+              ease: [0.22, 1, 0.36, 1],
+            }}
+            whileHover={{ y: -5 }}
+            className="group bg-white rounded-3xl p-5 border border-emerald-950/10 hover:border-[#E08E26] hover:shadow-xl flex flex-col justify-between h-full transition-colors duration-300"
           >
             <div>
               <Link href={post.href} className="block overflow-hidden rounded-2xl aspect-[16/10] bg-slate-100">
@@ -71,16 +83,16 @@ export function BlogGridWithPagination({
               </p>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
-              <span className="font-medium text-[#0B3B2E]">{post.author}</span>
+            <div className="mt-6 pt-4 border-t border-slate-100">
               <Link
                 href={post.href}
-                className="inline-flex items-center gap-1 font-bold uppercase tracking-wider text-[#E08E26] hover:text-[#0B3B2E]"
+                className="group/btn inline-flex items-center gap-2 bg-[#0B3B2E] hover:bg-[#E08E26] text-white text-xs font-semibold px-5 py-2.5 rounded-full transition-colors duration-300"
               >
-                Read More <ArrowRightIcon className="w-3.5 h-3.5" />
+                <span>Read More</span>
+                <ArrowRightIcon className="w-3.5 h-3.5 transition-transform duration-300 group-hover/btn:translate-x-0.5" />
               </Link>
             </div>
-          </article>
+          </motion.article>
         ))}
       </div>
 

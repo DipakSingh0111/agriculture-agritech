@@ -247,9 +247,9 @@
           "variants": {
             "AgriVantaHeroBanner1": {
               "eyebrow": "Growing a Smarter Future",
-              "titleLine1": "CULTIVATING A",
-              "titleLine2": "SMARTER",
-              "titleLine3": "TOMORROW",
+              "titleLine1": "Practical Tech",
+              "titleLine2": "For Better",
+              "titleLine3": "Harvests.",
               "description": "Empowering progressive farmers with autonomous field intelligence, resilient seed genetics, and regenerative agronomy for healthier soils and higher-margin harvests.",
               "backgroundImage": "/images/hero-sprout.jpg",
               "pills": [
@@ -275,13 +275,14 @@
         "AboutUs": {
           "variants": {
             "AgriVantaAboutUs1": {
-              "eyebrow": "About AgriVanta",
-              "title": "SMART AGRICULTURE SOLUTIONS",
-              "description": "At AgriVanta, we unite biological agronomy, satellite telemetry, and autonomous machinery to transform modern farming. From lab-verified microbial inputs to real-time root-zone analytics, we help growers reduce waste, protect soil capital, and achieve predictable, high-yield harvests.",
+              "eyebrow": "About Us",
+              "title": "Smart Farming, Real Harvest",
+              "description": "We combine soil telemetry, biological inputs, and precision drones to help growers cut waste and achieve reliable, high-yield harvests.",
               "highlights": [
-                "Climate-resilient hybrid seeds & biological soil enhancers",
-                "Real-time IoT moisture, pH, and NPK root-zone telemetry",
-                "End-to-end agronomy support from sowing to harvest"
+                "Healthy Soil",
+                "Water Saving",
+                "Smart Drones",
+                "Higher Yield"
               ],
               "ctaLabel": "Read More",
               "ctaHref": "/about",
@@ -388,31 +389,31 @@
         "WhyChooseUs": {
           "variants": {
             "AgriVantaWhyChooseUs1": {
-              "eyebrow": "Why Choose Us",
-              "title": "THE SCIENCE-FIRST ADVANTAGE FOR MODERN GROWERS",
-              "description": "We combine biological inputs, field sensors, autonomous drones, and market linkage into one accountable partnership.",
+              "eyebrow": "Why AgriVanta",
+              "title": "Built for Real Field Conditions",
+              "description": "We combine soil testing, irrigation sensors, and local agronomy support in one place so you do not have to manage five different vendors.",
               "image": "/images/agri-drone.jpg",
               "imageAlt": "Autonomous AgriTech drone over crops",
               "items": [
                 {
-                  "title": "Lab-Verified Agronomy",
-                  "desc": "Every microbial input and seed coating is backed by 20+ years of multi-climate field trials.",
-                  "icon": "sprout"
+                  "title": "Tested Soil & Crop Inputs",
+                  "desc": "Every bio-fertilizer and seed treatment is tested across local soil types before it reaches your farm.",
+                  "icon": "shield"
                 },
                 {
-                  "title": "Zero-Guesswork Telemetry",
-                  "desc": "LoRaWAN root-zone probes and 48-hour satellite NDVI deliver exact irrigation and NPK alerts.",
+                  "title": "Clear Soil & Weather Data",
+                  "desc": "Simple moisture sensors and satellite alerts tell you when and where to irrigate or fertilize.",
                   "icon": "cpu"
                 },
                 {
-                  "title": "Measurable 1-Season ROI",
-                  "desc": "Growers see +28% average harvest uplift alongside 35–40% savings in water and fertilizer.",
+                  "title": "Measurable Cost Savings",
+                  "desc": "Growers typically cut water and fertilizer waste by 30–40% within the first growing season.",
                   "icon": "trending"
                 },
                 {
-                  "title": "24/7 Regional Support",
-                  "desc": "Dedicated local agronomists and drone technicians support you from sowing to market offtake.",
-                  "icon": "users"
+                  "title": "Local Field Support",
+                  "desc": "Our regional agronomists and drone operators work alongside your team from sowing to harvest.",
+                  "icon": "award"
                 }
               ],
               "page": {
@@ -467,9 +468,9 @@
         "Services": {
           "variants": {
             "AgriVantaServices1": {
-              "eyebrow": "Our Services",
-              "title": "YOUR TRUSTED PARTNER IN AGRICULTURE",
-              "description": "End-to-end agro-intelligence and field execution services designed for healthier crops, lower input costs, and dependable market access.",
+              "eyebrow": "What We Do",
+              "title": "Farm Services",
+              "description": "Practical agronomy, irrigation, and equipment support tailored to your crops and soil.",
               "ctaLabel": "Explore Services",
               "ctaHref": "/services",
               "services": [
@@ -1006,8 +1007,8 @@
         "Testimonials": {
           "variants": {
             "AgriVantaTestimonials1": {
-              "eyebrow": "Testimonials",
-              "title": "FARMER TESTIMONIALS",
+              "eyebrow": "Grower Stories",
+              "title": "What Farmers Say",
               "ctaLabel": "Read Our Blog",
               "ctaHref": "/blog",
               "items": [
@@ -1060,8 +1061,8 @@
         "BlogNews": {
           "variants": {
             "AgriVantaBlogNews1": {
-              "eyebrow": "Our Blog",
-              "title": "EXPLORE OUR LATEST NEWS & INSIGHTS",
+              "eyebrow": "Field Notes",
+              "title": "Latest from the Field",
               "ctaLabel": "View All Articles",
               "ctaHref": "/insights",
               "readMoreLabel": "Read More",
@@ -1475,11 +1476,11 @@
         "CtaBanner": {
           "variants": {
             "AgriVantaCtaBanner1": {
-              "eyebrow": "Start Your Precision Journey",
-              "title": "READY TO GROW SMARTER THIS SEASON?",
-              "description": "Book a free field assessment with our agronomy team and discover how AgriVanta can boost yields while cutting water and input costs.",
+              "eyebrow": "Get Started",
+              "title": "Plan Your Next Season With Us",
+              "description": "Book a free field visit with our agronomy team to review your soil health, water usage, and input costs.",
               "backgroundImage": "/images/smart-irrigation.jpg",
-              "primaryCtaLabel": "Book Free Audit",
+              "primaryCtaLabel": "Book Free Visit",
               "primaryCtaHref": "/contact"
             }
           }
@@ -2280,7 +2281,7 @@
           "variants": {
             "AgriVantaFooter1": {
               "backgroundImage": "/images/hero-sprout.jpg",
-              "description": "Empowering modern growers with precision IoT telemetry, resilient seed genetics, and sustainable crop intelligence for higher-margin harvests.",
+              "description": "Helping farms save water, cut input waste, and grow healthier crops with practical field technology.",
               "quickLinksTitle": "Quick Links",
               "quickLinks": [
                 {
@@ -2296,12 +2297,16 @@
                   "href": "/solutions"
                 },
                 {
-                  "label": "Products",
-                  "href": "/products"
+                  "label": "FAQ",
+                  "href": "/resources/faq"
                 },
                 {
-                  "label": "Resources",
-                  "href": "/resources"
+                  "label": "Our Blog",
+                  "href": "/blog"
+                },
+                {
+                  "label": "Our Team",
+                  "href": "/team"
                 }
               ],
               "servicesTitle": "Our Services",

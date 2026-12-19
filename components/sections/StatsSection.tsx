@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useInView } from "framer-motion";
 import type { StatsSectionProps } from "@/types/site";
-import { MotionHoverCard, Reveal } from "@/components/ui/Motion";
+import { Reveal } from "@/components/ui/Motion";
 
 function AnimatedCounter({ value }: { value: string }) {
   const ref = useRef<HTMLSpanElement | null>(null);
@@ -56,19 +56,19 @@ export function StatsSection({ data }: StatsSectionProps) {
   const { items } = data;
 
   return (
-    <section className="py-8 lg:py-10 bg-white">
+    <section className="py-10 lg:py-12 bg-[#F7F9F5] border-y border-emerald-950/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-emerald-950/10">
           {items.map((stat, idx) => (
             <Reveal key={stat.label} delay={idx * 70}>
-              <MotionHoverCard className="rounded-2xl bg-[#0B3B2E] text-white px-5 py-6 sm:py-7 text-center border border-emerald-950/10 shadow-md">
-                <div className="font-display font-extrabold text-3xl sm:text-4xl text-[#F5B041] tracking-tight">
+              <div className="px-4 sm:px-8 py-4 sm:py-2 text-center">
+                <div className="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.75rem] text-[#0B3B2E] tracking-tight">
                   <AnimatedCounter value={stat.value} />
                 </div>
-                <div className="mt-1.5 text-xs sm:text-sm font-medium text-emerald-100/85">
+                <div className="mt-1.5 text-xs sm:text-sm font-medium text-slate-600">
                   {stat.label}
                 </div>
-              </MotionHoverCard>
+              </div>
             </Reveal>
           ))}
         </div>

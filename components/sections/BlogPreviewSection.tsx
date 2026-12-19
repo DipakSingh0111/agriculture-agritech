@@ -40,7 +40,7 @@ export function BlogPreviewSection({ data }: BlogPreviewSectionProps) {
                   <span className="text-slate-300">•</span>
                   <span className="text-slate-500">{post.category}</span>
                 </div>
-                <h3 className="mt-2 font-display font-bold text-lg uppercase tracking-tight text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors">
+                <h3 className="mt-2 font-display font-bold text-lg tracking-tight text-[#0B3B2E] group-hover:text-[#E08E26] transition-colors leading-snug">
                   {post.title}
                 </h3>
                 <p className="mt-2 text-sm text-slate-600 line-clamp-2 leading-relaxed">

@@ -1,4 +1,3 @@
-import React from "react";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/layout/PageHero";
 import { sectionsData } from "@/types/site";
