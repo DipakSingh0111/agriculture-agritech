@@ -303,14 +303,6 @@ export interface GalleryItem {
   image: string;
 }
 
-export interface CareerRole {
-  title: string;
-  dept: string;
-  location: string;
-  type: string;
-  summary: string;
-}
-
 export interface TeamMember {
   slug: string;
   name: string;
@@ -387,19 +379,6 @@ export interface ResourcesData {
   caseStudies: CaseStudyItem[];
 }
 
-export interface CareersData {
-  pageTitle: string;
-  eyebrow: string;
-  introTitle: string;
-  introDescription: string;
-  introImage: string;
-  perks: string[];
-  heading: string;
-  subheading: string;
-  applyLabel: string;
-  roles: CareerRole[];
-}
-
 export interface GetInTouchData {
   pageTitle: string;
   eyebrow: string;
@@ -465,12 +444,17 @@ export interface TeamPageData {
   members: TeamMember[];
 }
 
+export interface StatsData {
+  items: ServiceMetric[];
+}
+
 export interface AgriVantaSections {
   Global?: { variants: { AgriVantaGlobal1: GlobalData } };
   Header?: { variants: { AgriVantaHeader1: HeaderData } };
   PageHero?: { variants: { AgriVantaPageHero1: PageHeroData } };
   HeroBanner?: { variants: { AgriVantaHeroBanner1: HeroBannerData } };
   AboutUs?: { variants: { AgriVantaAboutUs1: AboutUsData } };
+  Stats?: { variants: { AgriVantaStats1: StatsData } };
   WhyChooseUs?: { variants: { AgriVantaWhyChooseUs1: WhyChooseUsData } };
   Services?: { variants: { AgriVantaServices1: ServicesData } };
   Testimonials?: { variants: { AgriVantaTestimonials1: TestimonialsData } };
@@ -481,7 +465,6 @@ export interface AgriVantaSections {
   Faqs?: { variants: { AgriVantaFaqs1: { items: FaqItem[] } } };
   Sustainability?: { variants: { AgriVantaSustainability1: SustainabilityData } };
   Resources?: { variants: { AgriVantaResources1: ResourcesData } };
-  Careers?: { variants: { AgriVantaCareers1: CareersData } };
   Contact?: { variants: { AgriVantaContact1: ContactData } };
   Gallery?: { variants: { AgriVantaGallery1: GalleryData } };
   Team?: { variants: { AgriVantaTeam1: TeamPageData } };
@@ -528,6 +511,10 @@ export interface AboutSplitSectionProps {
   data?: AboutUsData;
 }
 
+export interface StatsSectionProps {
+  data?: StatsData;
+}
+
 export interface WhyChooseUsSectionProps {
   data?: WhyChooseUsData;
   theme?: "light" | "dark";
@@ -569,10 +556,6 @@ export interface ResourcesSectionProps {
   data?: ResourcesData;
 }
 
-export interface CareersSectionProps {
-  data?: CareersData;
-}
-
 export interface ContactSectionProps {
   data?: ContactData;
 }
@@ -611,6 +594,7 @@ export interface SectionProps {
   PageHero: PageHeroSectionProps;
   Hero: HeroSectionProps;
   About: AboutSplitSectionProps;
+  Stats: StatsSectionProps;
   WhyChooseUs: WhyChooseUsSectionProps;
   Services: ServicesSectionProps;
   ServiceDetail: ServicesDetailSectionProps;
@@ -623,7 +607,6 @@ export interface SectionProps {
   Faqs: FaqsSectionProps;
   Sustainability: SustainabilitySectionProps;
   Resources: ResourcesSectionProps;
-  Careers: CareersSectionProps;
   Contact: ContactSectionProps;
   GetInTouch: GetInTouchSectionProps;
   Gallery: GallerySectionProps;

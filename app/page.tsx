@@ -2,6 +2,7 @@ import React from "react";
 import { sectionsData } from "@/types/site";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { AboutSplitSection } from "@/components/sections/AboutSplitSection";
+import { StatsSection } from "@/components/sections/StatsSection";
 import { WhyChooseUsSection } from "@/components/sections/WhyChooseUsSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
@@ -17,6 +18,7 @@ export default function HomePage() {
     <div className="w-full overflow-hidden">
       <HeroSection data={sectionData.HeroBanner?.variants?.AgriVantaHeroBanner1} />
       <AboutSplitSection data={sectionData.AboutUs?.variants?.AgriVantaAboutUs1} />
+      <StatsSection data={sectionData.Stats?.variants?.AgriVantaStats1} />
       <WhyChooseUsSection
         data={sectionData.WhyChooseUs?.variants?.AgriVantaWhyChooseUs1}
         theme="dark"
